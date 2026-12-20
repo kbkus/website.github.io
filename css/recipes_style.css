@@ -467,50 +467,166 @@
 
 .card.pinned { border-color: #c2564a; }
 
-/* ---------- a card opened wide ----------
-   An open recipe spans the full grid width and lays its photo, ingredients
-   and steps out side by side instead of growing in one tall column. */
+/* ---------- the open-recipe drawer ----------
+   The card stays put and acts as a tab; the recipe slides out in a
+   full-width panel below the card's row, with a notch pointing back at
+   whichever card opened it. */
 
-.card.expanded
+.card.is-open
+{
+    border-color: #c2564a;
+    box-shadow: 2px 3px 0 rgba(140, 59, 49, 0.3);
+}
+
+.card.is-open summary:after { content: " \2212"; }
+
+.recipe-panel
 {
     grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: minmax(220px, 30%) 1fr;
-    align-items: stretch;
+    position: relative;
+    margin: 14px 0 6px 0;
+    background-color: #fffdf7;
+    border: 2px solid #c2564a;
+    border-radius: 12px 9px 14px 8px / 9px 13px 8px 12px;
+    box-shadow: 2px 4px 0 rgba(140, 59, 49, 0.18);
+    text-align: left;
 }
 
-.card.expanded img
+/* the notch, sitting on the panel's top edge under the open card */
+.recipe-panel:before,
+.recipe-panel:after
 {
-    height: 100%;
-    min-height: 260px;
+    content: "";
+    position: absolute;
+    left: var(--notch, 50%);
+    width: 0;
+    height: 0;
+    transform: translateX(-50%);
+    border-left: 11px solid transparent;
+    border-right: 11px solid transparent;
 }
 
-.card.expanded .card-body { padding: 18px 22px 22px 22px; }
+.recipe-panel:before
+{
+    top: -13px;
+    border-bottom: 13px solid #c2564a;
+}
 
-.card.expanded h3 { font-size: 31px; }
+.recipe-panel:after
+{
+    top: -10px;
+    border-bottom: 13px solid #fffdf7;
+}
 
-/* Ingredients and steps sit in real columns, so each heading stays with its
-   own list instead of flowing down one column and across. The grid goes on an
-   inner wrapper: <details> puts its non-summary children in an anonymous box,
-   so a grid on <details> itself never reaches them. */
-.card.expanded .recipe-cols
+.panel-inner
+{
+    display: grid;
+    grid-template-columns: minmax(180px, 26%) 1fr;
+    align-items: stretch;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.panel-photo { overflow: hidden; }
+
+.panel-photo img
+{
+    width: 100%;
+    height: 100%;
+    min-height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.panel-body { padding: 18px 22px 22px 22px; }
+
+.panel-head
+{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.panel-head h3
+{
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 31px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #8c3b31;
+    margin: 0;
+}
+
+.panel-head .meta
+{
+    font-size: 12px;
+    color: #7b6659;
+    margin: 2px 0 0 0;
+}
+
+.panel-close
+{
+    flex: none;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    font-size: 19px;
+    line-height: 1;
+    color: #8c3b31;
+    background: none;
+    border: 2px solid #c2564a;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.panel-close:hover { color: #fffdf7; background-color: #c2564a; }
+.panel-close:focus { outline: none; }
+.panel-close:focus-visible { outline: 2px solid #8c3b31; outline-offset: 2px; }
+
+/* ingredients and steps side by side, each heading with its own list */
+.recipe-panel .recipe-cols
 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     column-gap: 32px;
     align-items: start;
-    margin-top: 6px;
 }
 
-.card.expanded .r-ingredients h4,
-.card.expanded .r-steps h4 { margin-top: 0; }
+.recipe-panel .recipe-cols h4 { margin-top: 0; }
+
+.recipe-panel .group-label
+{
+    font-size: 12px;
+    font-style: italic;
+    color: #7b6659;
+    margin: 8px 0 2px 0;
+}
+
+.recipe-panel ul, .recipe-panel ol
+{
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13.5px;
+}
+
+.recipe-panel li { margin-bottom: 3px; }
+
+.recipe-panel h4
+{
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 21px;
+    color: #8c3b31;
+    margin: 12px 0 2px 0;
+}
 
 @media (max-width: 760px)
 {
-    .card.expanded { grid-template-columns: 1fr; }
-    .card.expanded img { min-height: 0; }
-    .card.expanded .recipe-cols { grid-template-columns: 1fr; }
-    .card.expanded .r-steps h4 { margin-top: 12px; }
+    .panel-inner { grid-template-columns: 1fr; }
+    .panel-photo img { min-height: 0; height: 200px; }
+    .recipe-panel .recipe-cols { grid-template-columns: 1fr; }
+    .recipe-panel .r-steps h4 { margin-top: 14px; }
 }
 
 /* ---------- shopping list tray ---------- */

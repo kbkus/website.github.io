@@ -172,12 +172,6 @@
 		btn.addEventListener('click', function () { setPinned(card, !isPinned(card)); });
 		card.insertBefore(btn, card.firstChild);
 
-		var det = card.querySelector('details');
-		if (det) {
-			det.addEventListener('toggle', function () {
-				card.classList.toggle('expanded', det.open);
-			});
-		}
 	});
 
 	jumpBtn.addEventListener('click', function () {
