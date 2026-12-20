@@ -1,0 +1,98 @@
+/* Small screens.
+   On desktop the site title and the nav links are both absolutely
+   positioned inside #header, at top:30px and top:45px. There is room for
+   that on a wide screen; on a phone they land on top of each other and
+   the links are hard to hit. Here the header goes back to normal flow and
+   stacks: title first, then the links centred and wrapped, with tap
+   targets big enough to hit. The ID-based selectors are deliberate — they
+   have to outrank the per-page rules like `.about #links`. */
+
+@media (max-width: 760px)
+{
+    #header
+    {
+        position: relative;
+        height: auto;
+        padding: 16px 10px 10px 10px;
+        text-align: center;
+    }
+
+    /* the desktop hover treatment repositions the header; not on mobile */
+    #header:hover
+    {
+        position: relative;
+        height: auto;
+        background-color: transparent;
+    }
+
+    /* the title wrapper (.AboutTitle, .RecipesTitle, …) */
+    #header > div { position: static; width: auto; }
+
+    #header #name
+    {
+        position: static;
+        display: block;
+        width: auto;
+        text-align: center;
+        font-size: 23px;
+        letter-spacing: 1px;
+        margin: 0 0 12px 0;
+    }
+
+    #header #links
+    {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2px 14px;
+        top: auto;
+        right: auto;
+    }
+
+    #header #links a
+    {
+        display: inline-block;
+        padding: 11px 8px;  /* ~44px tall tap target */
+        font-size: 14px;
+    }
+
+    /* Content no longer has to clear an absolutely positioned header. */
+    .about .body-main { padding-top: 10px; width: 92%; height: auto; }
+    .about .column { width: 100%; float: none; margin: 0 0 18px 0; }
+
+    .paintings .body-main,
+    .photography .body-main
+    {
+        margin-top: 14px;
+        column-count: 1;
+        width: 92%;
+    }
+
+    .recipes .body-main { margin-top: 14px; width: 92%; }
+
+    .contact .body-main
+    {
+        position: static;
+        width: 92%;
+        height: auto;
+        margin: 26px auto;
+    }
+
+    .contact .contact-info { position: static; width: auto; top: auto; }
+
+    /* the footer is pinned to the bottom of the viewport on desktop */
+    #footer
+    {
+        position: static;
+        margin-top: 28px;
+        padding-bottom: 18px;
+    }
+}
+
+/* Two columns rather than three while the galleries are still roomy. */
+@media (min-width: 761px) and (max-width: 1100px)
+{
+    .paintings .body-main,
+    .photography .body-main { column-count: 2; }
+}
