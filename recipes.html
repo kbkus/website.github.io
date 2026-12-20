@@ -32,6 +32,22 @@
 					<h1>RECIPES</h1>
 					<p>Dishes I keep coming back to &mdash; collected, tested, and written down so I stop losing them.</p>
 				</div>
+				<div class="search-dock">
+				<div class="recipe-search">
+					<div class="search-row">
+						<input type="text" id="recipe-search" autocomplete="off"
+							placeholder="Search by name, ingredient, or step…"
+							aria-label="Search recipes">
+						<button type="button" class="search-clear" aria-label="Clear search" hidden>×</button>
+					</div>
+					<p class="search-count" aria-live="polite"></p>
+				</div>
+				</div>
+				<div class="pin-bar" hidden>
+					<button type="button" id="pin-jump">Jump to pinned (0)</button>
+					<button type="button" id="tray-toggle" aria-expanded="false">Shopping list</button>
+					<button type="button" id="pin-clear">Clear pins</button>
+				</div>
 				<div class="section-nav">
 					<a href="#appetizers-snacks">Appetizers &amp; Snacks</a>
 					<a href="#kaci-salads">Kaci Salads</a>
@@ -42,6 +58,8 @@
 					<a href="#finishing-touches">Finishing Touches</a>
 					<a href="#desserts">Desserts</a>
 				</div>
+				<h2 class="section-title" id="pinned-heading" hidden>Pinned</h2>
+				<div class="grid" id="pinned-grid" hidden></div>
 				<h2 class="section-title" id="appetizers-snacks">Appetizers &amp; Snacks</h2>
 				<div class="grid">
 					<div class="card">
@@ -51,7 +69,9 @@
 							<p class="meta">Serves 4–6 · 20 minutes · from @alltypesofbowls&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 cups figs, halved</li>
 									<li>½ cup goat cheese</li>
@@ -61,7 +81,9 @@
 									<li>4 tbsp hot pepper jelly</li>
 									<li>Fresh thyme</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 350°F.</li>
 									<li>Top each fig half (2 cups) with a little goat cheese (½ cup in all). Wrap with a strip of prosciutto (3–4 slices in all) and set on a lined sheet pan.</li>
@@ -69,6 +91,8 @@
 									<li>Bake 10 minutes, or air fry at 350°F for 8–10 minutes, until the prosciutto is crisp at the edges.</li>
 									<li>Sprinkle with thyme and serve warm.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -79,7 +103,9 @@
 							<p class="meta">Serves 1 · @axelriolondon, based on a recipe from sirogohan.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 egg yolk</li>
 									<li>1½ tsp soy sauce</li>
@@ -89,7 +115,9 @@
 									<li>1 bowl hot cooked Japanese rice</li>
 									<li>Sliced scallions, to top (shown in the photo)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Stir the soy sauce (1½ tsp) and mirin (½ tsp) together in a very small bowl or cup.</li>
 									<li>Separate the egg and slide the yolk (1 whole) into the soy mixture without breaking it.</li>
@@ -97,6 +125,8 @@
 									<li>Spoon the yolk over the hot rice (1 bowl) with a little of the marinade. Top with scallions.</li>
 									<li>The yolk stays raw, so use a very fresh or pasteurized egg.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -107,7 +137,9 @@
 							<p class="meta">Serves 1–2 · 10 minutes · Kaci&#x27;s own recipe</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Guacamole</p>
 								<ul>
 									<li>1 ripe avocado</li>
@@ -122,13 +154,17 @@
 									<li>White onion, finely diced</li>
 									<li>Tomato, finely diced</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Mash the avocado (1 whole) in a mortar and pestle.</li>
 									<li>Add a few cracks of salt and pepper, to taste. Shake in a little garlic powder and onion powder, plus red chili flakes if you want some heat.</li>
 									<li>Squeeze in the lime or lemon juice (1 whole fruit) and mash again.</li>
 									<li>If you like, stir in finely diced white onion and tomato, to taste.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -139,7 +175,9 @@
 							<p class="meta">Serves 3 · 10 minutes · themodernnonna.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 cups diced peaches (about 3 peaches)</li>
 									<li>½ cup diced cucumber</li>
@@ -153,12 +191,16 @@
 									<li>1 tbsp olive oil</li>
 									<li>Tortilla chips, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Cut the peaches (2 cups), cucumber (½ cup), peppers (2 whole) and onion (¼ onion) into small, even pieces.</li>
 									<li>In a bowl, toss with the parsley (¼ cup), lime juice (½ lime), salt and olive oil (1 tbsp).</li>
 									<li>Taste and adjust. Serve with chips. It&#x27;s best the same day.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -169,7 +211,9 @@
 							<p class="meta">Serves 4 · recreated from @brekkyattiffanys&#x27; post; dressing is an estimate</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 lb Persian cucumbers (about 5)</li>
 									<li>1 tsp salt</li>
@@ -182,7 +226,9 @@
 									<li>1 tsp toasted sesame oil</li>
 									<li>2 tsp chili oil, with flakes</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Trim the cucumbers (1 lb). Lay one between two chopsticks, which stop the knife from going all the way through.</li>
 									<li>Slice thinly on the diagonal, cutting only about halfway down, along the whole length.</li>
@@ -191,6 +237,8 @@
 									<li>Stir the garlic (2 cloves), soy sauce (2 tbsp), vinegar (1 tbsp), sugar (2 tsp), sesame oil (1 tsp) and chili oil (2 tsp) until the sugar dissolves.</li>
 									<li>Pour over the cucumbers and turn to coat. Chill at least 30 minutes so the dressing soaks into the cuts.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -201,7 +249,9 @@
 							<p class="meta">Serves 2–4 · 30 minutes · from @whenmeateatsveg&#x27;s caption; some amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>12 oz fresh baby corn, halved lengthwise (~3 cups)</li>
 									<li>¼ cup butter (60 g)</li>
@@ -213,13 +263,17 @@
 									<li>½ tsp chili flakes</li>
 									<li>Spicy mayonnaise, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Line a sheet pan with parchment. Pat the corn (12 oz, ~3 cups) very dry.</li>
 									<li>Melt the butter (¼ cup). Stir in the garlic (5 cloves), parmesan (¾ cup), parsley (2 tbsp) and chili flakes (½ tsp).</li>
 									<li>Toss the corn in the mixture until coated. Lay cut side down on the pan and spoon over anything left in the bowl.</li>
 									<li>Roast 20 minutes, until crisp and golden. Serve with spicy mayonnaise.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -230,7 +284,9 @@
 							<p class="meta">Serves 1–2 · 10 minutes · from @the_foodiediaries&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 eggs</li>
 									<li>Sesame or neutral oil</li>
@@ -245,7 +301,9 @@
 									<li>Sesame seeds</li>
 									<li>Cooked rice and chili oil, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Mix the soy sauce (1 tbsp), water (½ tbsp) and brown sugar (1 tsp).</li>
 									<li>Heat the oil in a small skillet over medium. Cook the onion, green onions, garlic and chili until the onion is translucent.</li>
@@ -253,6 +311,8 @@
 									<li>Pour the sauce around the eggs. Cook until the whites are set and the sauce bubbles and thickens.</li>
 									<li>Slide over rice and top with chili oil if you like.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -263,7 +323,9 @@
 							<p class="meta">Serves 1–2 · from @dianemorrisey&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>½ cup Greek yogurt</li>
 									<li>1 garlic clove, minced</li>
@@ -277,7 +339,9 @@
 									<li>Chopped chives</li>
 									<li>Toast, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Mix the yogurt (½ cup), garlic (1 clove) and a pinch of flaky salt. Spread in a bowl, making a dip in the middle for the eggs.</li>
 									<li>Poach the eggs (3 whole) and set them in the dip.</li>
@@ -285,6 +349,8 @@
 									<li>Add the chili flakes (½ tsp) and swirl. Add the olive oil (1 drizzle).</li>
 									<li>Pour the butter over the eggs. Finish with a pinch of flaky salt and chives. Serve with toast.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -295,7 +361,9 @@
 							<p class="meta">Makes 6 eggs · 15 minutes, plus 6 hours to marinate · twoplaidaprons.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Eggs and Aromatics</p>
 								<ul>
 									<li>6 large eggs</li>
@@ -313,7 +381,9 @@
 									<li>¼ cup water</li>
 									<li>Rice and sesame oil, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Bring a pot of water to a boil, with the vinegar (2 tbsp per 5 cups) if using. Gently lower in the eggs (6 whole) and boil 6 minutes. Move to ice water until cold.</li>
 									<li>Mix the soy sauce (½ cup plus 2 tbsp), honey (5 tbsp) and water (¼ cup) until the honey dissolves. Stir in the yellow onion (⅓ cup), garlic (3 cloves), green onion (1 whole), chili (1 whole) and sesame seeds (1 tbsp).</li>
@@ -321,6 +391,8 @@
 									<li>Cover and chill at least 6 hours or overnight. Turn any eggs that float.</li>
 									<li>Serve over rice with some marinade and a little sesame oil.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -331,7 +403,9 @@
 							<p class="meta">Makes 5 eggs · 25 minutes · from @lorrycraves&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Eggs</p>
 								<ul>
 									<li>5 eggs</li>
@@ -348,7 +422,9 @@
 									<li>1 tbsp soy sauce</li>
 									<li>1 tsp sugar</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the water (4 cups) in a small pot to 167°F. Use a thermometer.</li>
 									<li>Gently lower in the eggs (5 whole). Hold the water at about 167°F for 13 minutes, adjusting the heat as needed. For jammier yolks, go 14–15 minutes.</li>
@@ -356,6 +432,8 @@
 									<li>Stir the dashi powder (¼ tsp) into the hot water (¼ cup). Add the mirin (1 tbsp), soy sauce (1 tbsp) and sugar (1 tsp) and stir until dissolved.</li>
 									<li>Crack the eggs into bowls and pour the sauce around them. Top with green onions and sesame seeds. Serve alone or over udon or rice.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -366,7 +444,9 @@
 							<p class="meta">Serves 4 as a starter · from @simply_alessandraa&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Pea Purée</p>
 								<ul>
 									<li>1–2 cups fresh or frozen peas</li>
@@ -383,7 +463,9 @@
 									<li>1 ball burrata (4 oz, ~½ cup)</li>
 									<li>Toasted baguette</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Cook the peas (1–2 cups) in heavily salted boiling water, 5 minutes for fresh or 3 minutes for frozen. Drain. Save a spoonful of whole peas (1–2 tbsp).</li>
 									<li>Sauté the rest with butter (1 pat), olive oil (1 tbsp), salt and pepper 1 minute. Add more butter (1 pat) and a handful of the leek. Cook until the leek is translucent.</li>
@@ -391,6 +473,8 @@
 									<li>Cover the remaining leek with oil in a small pan. Fry over medium-low, stirring, until mostly light golden. Drain on paper towels and salt.</li>
 									<li>Spread the purée on a plate. Top with the whole peas, fried leeks and burrata (1 ball). Finish with olive oil and pepper, and serve with the baguette.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -401,7 +485,9 @@
 							<p class="meta">Serves 2–4 · 15 minutes · @foodmymuse, from @prepare.meals&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Tomatoes and Burrata</p>
 								<ul>
 									<li>2 cups cherry tomatoes</li>
@@ -420,13 +506,17 @@
 									<li>2 tbsp lemon juice</li>
 									<li>¼ cup grated parmesan</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Toss the tomatoes (2 cups) with a drizzle of olive oil, the sugar (¼ tsp) and the salt and pepper (½ tsp).</li>
 									<li>Roast 5–7 minutes, until the skins just start to burst.</li>
 									<li>In a food processor, blend the olive oil (⅓ cup), pistachios (¼ cup), cilantro (½ cup), scallions (½ cup), lemon juice (2 tbsp) and parmesan (¼ cup). Season to taste.</li>
 									<li>Spoon the tomatoes into a bowl with the sauce. Set the burrata (1 ball) on top, finish with olive oil and pepper, and serve with bread.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -437,7 +527,9 @@
 							<p class="meta">Serves 6 · 25 minutes, plus 30 to marinate · spoonforkbacon.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Tomato Topping</p>
 								<ul>
 									<li>8 Roma tomatoes, seeded and diced</li>
@@ -455,7 +547,9 @@
 									<li>2 tbsp unsalted butter, melted and cooled</li>
 									<li>Salt and black pepper, to taste</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Fold together the tomatoes (8 whole), basil (½ cup), garlic (1 clove, microplaned), balsamic (1 tbsp), olive oil (3 tbsp), salt (1 tsp) and pepper (¼ tsp). Marinate 30 minutes.</li>
 									<li>Heat oven to 350°F. Brush a sheet pan with olive oil (1 tbsp).</li>
@@ -463,6 +557,8 @@
 									<li>Bake 6 minutes, flip, and bake 4 minutes more. Let cool.</li>
 									<li>Spoon the tomatoes onto each toast and top with basil.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -473,7 +569,9 @@
 							<p class="meta">Serves 6 · 35 minutes · from @holistic.foodie&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>10 figs, halved</li>
 									<li>10 oz seedless grapes (~2 cups)</li>
@@ -488,7 +586,9 @@
 									<li>Toasted baguette</li>
 									<li>Flaky salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. In a baking dish, toss the figs (10 whole) and grapes (10 oz, ~2 cups) with the balsamic (3 tbsp), olive oil (2 tbsp) and honey (1 tbsp). Roast 8 minutes.</li>
 									<li>Nestle the feta (1 block) in the middle. Top with the rest of the olive oil (½ tbsp) and honey (1 tbsp), the Aleppo pepper (½–1 tsp) and thyme (4–5 sprigs).</li>
@@ -496,6 +596,8 @@
 									<li>Broil the feta 3–5 minutes, until golden on top.</li>
 									<li>Set the feta on the fruit, sprinkle with flaky salt and serve with the baguette.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -506,7 +608,9 @@
 							<p class="meta">Serves 2 · 20 minutes · from @thewellnutt&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Artichokes</p>
 								<ul>
 									<li>1 can (14 oz) quartered artichoke hearts, drained (~1½ cups)</li>
@@ -525,7 +629,9 @@
 									<li>Pinch of salt</li>
 									<li>Garlic powder, to taste</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the air fryer to 400°F.</li>
 									<li>Drain the artichokes (1 can, ~1½ cups) and pat very dry.</li>
@@ -533,6 +639,8 @@
 									<li>Air fry 14–16 minutes, until browned and crisp. Flip halfway if you like.</li>
 									<li>Stir together the yogurt (1 cup), lemon juice (½ lemon), parmesan (1–2 tbsp), salt and garlic powder. Serve for dipping.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -543,7 +651,9 @@
 							<p class="meta">Serves 4–6 · 45 minutes · from @homemade_always&#x27;s caption; method written for this card</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Ceviche</p>
 								<ul>
 									<li>1½ lbs medium shrimp, peeled, deveined and chopped</li>
@@ -563,7 +673,9 @@
 									<li>Salt</li>
 									<li>Tostadas or chips, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Combine the shrimp (1½ lbs) and lime juice (1 cup) in a glass bowl. Cover and chill 30 minutes, stirring once, until pink and opaque throughout.</li>
 									<li>In a molcajete, grind the garlic (1 clove), peppercorns, chiltepin and a good pinch of salt. Mash in the serranos (2 whole).</li>
@@ -571,6 +683,8 @@
 									<li>Fold in the avocado (1 whole) last. Salt to taste and serve cold the same day with tostadas.</li>
 									<li>Lime juice firms shrimp but doesn&#x27;t kill germs the way heat does. To be safe, boil the shrimp 1–2 minutes first, then cool and marinate.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -581,7 +695,9 @@
 							<p class="meta">Serves 8 · 25 minutes · damndelicious.net</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Brie</p>
 								<ul>
 									<li>1 wheel brie, at room temperature (8 oz, ~1 cup)</li>
@@ -600,7 +716,9 @@
 									<li>½ cup pecan halves, chopped</li>
 									<li>¼ cup dried cranberries</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 350°F. Put the brie (1 wheel) on a rimmed baking sheet or in a 5&quot; cast-iron skillet. Sprinkle with brown sugar (1 tbsp).</li>
 									<li>Bake 12–15 minutes, until softened. Cool 5–10 minutes.</li>
@@ -608,6 +726,8 @@
 									<li>Bring to a boil, then simmer 1–2 minutes, stirring occasionally, until foamy. Stir in the pecans (½ cup) and cranberries (¼ cup).</li>
 									<li>Spoon over the warm brie and serve with crackers or baguette.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -618,7 +738,9 @@
 							<p class="meta">Serves 6 · 45 minutes · cozycravings.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>4 slices bacon</li>
 									<li>½ medium butternut squash, cubed (about 2 cups)</li>
@@ -633,13 +755,17 @@
 									<li>1 tsp salt</li>
 									<li>½ tsp pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Cook the bacon (4 slices) in a large skillet over medium heat until crispy, 8–10 minutes. Drain on a paper towel. Leave the fat in the skillet.</li>
 									<li>Add the squash (2 cups) to the bacon fat, still over medium heat. Cook 10–20 minutes, stirring occasionally, until tender. The time depends on the size of the cubes. Add a little olive oil if the skillet gets dry.</li>
 									<li>Stir in the sage (1 tbsp), vinegar (2 tsp), honey (1 tbsp), salt (1 tsp) and pepper (½ tsp). Cook about 2 minutes.</li>
 									<li>Spread the ricotta (1 cup) over the toasted baguette (1 loaf). Top with the squash, then the bacon.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -650,7 +776,9 @@
 							<p class="meta">Serves 4 · 1 hour · from @dr.vegan&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Vegetables</p>
 								<ul>
 									<li>2–3 zucchini, thinly sliced</li>
@@ -668,7 +796,9 @@
 									<li>½ tsp salt</li>
 									<li>½ tsp black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Line a sheet pan with parchment and oil it.</li>
 									<li>Sauté the zucchini (2–3 whole) and onions (1–2 whole) in olive oil with salt (½ tsp) over medium 10–15 minutes, until soft.</li>
@@ -676,6 +806,8 @@
 									<li>Fold in the vegetables and basil. Spread thinly on the pan. Sprinkle with cornmeal and drizzle with olive oil.</li>
 									<li>Bake 35–40 minutes, until golden and crisp at the edges.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -686,7 +818,9 @@
 							<p class="meta">Serves 8 · 45 minutes · @dianemorrisey, after @thenoshery</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Pickled Peaches</p>
 								<ul>
 									<li>4 peaches, cut into quarters or eighths</li>
@@ -707,7 +841,9 @@
 									<li>Olive oil and balsamic glaze</li>
 									<li>Salt and black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the balsamic (1 cup), white vinegar (½ cup), salt (2 tsp) and honey (2 tbsp) over medium until dissolved. Off the heat, add the cold water (1 cup).</li>
 									<li>Put the peaches (4 whole), rosemary (1 sprig) and thyme (3 sprigs) in a bowl or jar. Pour the liquid over and pickle 30 minutes. Drain.</li>
@@ -715,6 +851,8 @@
 									<li>Thread each skewer with a wrapped peach, a basil leaf and a mozzarella pearl (8 oz, ~1½ cups in all).</li>
 									<li>Drizzle with olive oil and balsamic glaze. Season with salt and pepper.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -725,7 +863,9 @@
 							<p class="meta">Serves 8 · 2¼ hours · howsweeteats.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Soft Pretzels</p>
 								<ul>
 									<li>1½ cups warm water</li>
@@ -747,7 +887,9 @@
 									<li>2 chipotle peppers in adobo, diced</li>
 									<li>1 tbsp adobo sauce from the can</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>In a stand mixer with a dough hook, combine the warm water (1½ cups), honey (2 tsp) and yeast (2¼ tsp). Rest 5–10 minutes, until foamy.</li>
 									<li>Mix in the flour (4½ cups), salt (2 tsp) and melted butter (4 tbsp) until combined. Cover and let rise somewhere warm 1 hour, until doubled. Punch down and turn out onto a floured counter.</li>
@@ -757,6 +899,8 @@
 									<li>For the cheese, melt the butter (2 tbsp) in a small saucepan over medium heat. Whisk in the flour (2 tbsp) for 1–2 minutes, until golden and bubbly. Whisk in the beer (1 cup).</li>
 									<li>On low heat, stir in the cheddar (16 oz, ~4 cups) a small handful at a time until smooth. Whisk in the chipotles (2 peppers) and adobo sauce (1 tbsp). Serve right away with the pretzels.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -767,7 +911,9 @@
 							<p class="meta">Serves 4–6 · 5½ hours prep, 1 hour 10 minutes cooking · Melina Hammer, food52.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Dough (makes 2; freeze one)</p>
 								<ul>
 									<li>2 cups all-purpose flour</li>
@@ -793,7 +939,9 @@
 									<li>1 large egg, beaten</li>
 									<li>2 tbsp chopped parsley</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Pulse the flour (2 cups), cornmeal (½ cup), sugar (1 tsp) and salt (1 tsp) in a food processor, then the butter (1 cup) to pea size. Pulse in the yogurt (½ cup), ice water (3 tbsp) and vinegar (2 tbsp), whisked, until a clump holds. Wrap as 2 disks. Chill 40 minutes to 3 days.</li>
 									<li>Oil a cast-iron skillet over medium. Salt the shallots (4 small) and brown cut side down 5 minutes. Turn, cook on medium-low 2–4 minutes and remove.</li>
@@ -803,6 +951,8 @@
 									<li>Pleat the edge with wet fingertips. Brush with the egg (1 large) and season with pepper. Freeze about 4 hours, until solid, or wrap and freeze up to 2 weeks.</li>
 									<li>Bake from frozen on a room-temperature pan lined with parchment at 400°F for 35 minutes. Rotate and bake 7–10 minutes, until deeply golden. Cool 10–30 minutes. Top with parsley (2 tbsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -816,7 +966,9 @@
 							<p class="meta">Makes 1 large or 2 small portions · @themodernnonna, from @eatinghealthygram&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Salad</p>
 								<ul>
 									<li>½ English cucumber, finely diced</li>
@@ -832,7 +984,9 @@
 									<li>1 tbsp honey Dijon mustard</li>
 									<li>Salt and pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>If you like, toast the walnuts (6–7 nuts) in a dry pan on the stove for a few minutes. Pecans work too. Chop.</li>
 									<li>Chop everything as small as you can. Combine the cucumber (½ whole), chives (¼ cup), spinach (3–4 cups), strawberries (1 cup) and walnuts in a bowl.</li>
@@ -840,6 +994,8 @@
 									<li>Pour over the salad and mix.</li>
 									<li>To make it plant-based, use regular Dijon and a little maple syrup or agave.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -850,7 +1006,9 @@
 							<p class="meta">Serves 4 · recreated from @oksanaritchie&#x27;s post, after Sabrina Ghayour; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>4 oranges</li>
 									<li>1 blood orange</li>
@@ -865,7 +1023,9 @@
 									<li>Small handful of mint, shredded</li>
 									<li>Flaky salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Toss the onion (½ onion) with the vinegar (1 tbsp) and a pinch of salt. Let sit 15 minutes.</li>
 									<li>Toast the pine nuts (3 tbsp) in a dry skillet over medium-low 3–4 minutes, shaking often, until golden.</li>
@@ -873,6 +1033,8 @@
 									<li>Scatter the onion and olives (½ cup) over the oranges. Spoon on any vinegar left in the bowl, then drizzle with the olive oil (3 tbsp).</li>
 									<li>Finish with the pul biber (1 tsp), pine nuts, mint and flaky salt.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -883,7 +1045,9 @@
 							<p class="meta">Serves 1 · 30 minutes · @boroughchef, from @foodsforweightloss&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>5 baby zucchini, halved and scored</li>
 									<li>⅓ cup green or Puy lentils (60 g)</li>
@@ -897,13 +1061,17 @@
 									<li>Crumbled feta</li>
 									<li>Salt and black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Simmer the lentils (⅓ cup) in water 20–25 minutes, until tender. Drain.</li>
 									<li>Heat olive oil in a skillet over medium. Sear the zucchini (5 whole) cut side down until golden. Turn and cook 2–3 minutes more.</li>
 									<li>Toss the lentils and zucchini with the arugula (1 handful), mint (1 tbsp), chili flakes, lemon, olive oil, salt and pepper.</li>
 									<li>Top with the feta.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -914,7 +1082,9 @@
 							<p class="meta">Serves 2 · 25 minutes · pickuplimes.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Peanut Dressing</p>
 								<ul>
 									<li>3 tbsp natural peanut butter</li>
@@ -932,13 +1102,17 @@
 									<li>1 tbsp toasted sesame seeds</li>
 									<li>1 tbsp chili crisp</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Whisk the peanut butter (3 tbsp), soy sauce (1 tbsp), lime juice (½ lime), honey (1 tsp), garlic powder (¾ tsp) and water (1 tbsp) until smooth.</li>
 									<li>Slice the cucumbers (9 whole) into bite-size pieces. Toss with the dressing and most of the cilantro, peanuts and sesame seeds.</li>
 									<li>Let rest 10 minutes.</li>
 									<li>Top with the rest of the cilantro (¼ cup in all), peanuts (¼ cup in all) and sesame seeds (1 tbsp in all), and the chili crisp (1 tbsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -949,7 +1123,9 @@
 							<p class="meta">Serves 4–6 · 20 minutes · dishingouthealth.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Dressing</p>
 								<ul>
 									<li>3 tbsp minced shallot</li>
@@ -969,13 +1145,17 @@
 									<li>2 tbsp chopped parsley</li>
 									<li>2 oz feta, crumbled (~½ cup)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Whisk the shallot (3 tbsp), lemon juice (1½ tbsp), olive oil (⅓ cup), salt (¼ tsp) and pepper (¼ tsp).</li>
 									<li>Heat the olive oil (2 tsp) in a large skillet over medium. Cook the asparagus (1 lb) about 5 minutes, until crisp-tender. Season with salt (¼ tsp) and let rest 5 minutes.</li>
 									<li>In a bowl, combine the asparagus, pistachios (⅓ cup), dill (3 tbsp), parsley (2 tbsp), feta (2 oz, ~½ cup) and pepper (¼ tsp).</li>
 									<li>Toss with the dressing and serve.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -986,7 +1166,9 @@
 							<p class="meta">Serves 4 · recreated from @dinhdinhkitchen&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Bowl</p>
 								<ul>
 									<li>1 large bunch kale, stemmed and thinly sliced</li>
@@ -1007,13 +1189,17 @@
 									<li>½ tsp kosher salt</li>
 									<li>¼ tsp black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Whisk the passion fruit pulp (¼ cup), vinegar (1 tbsp), honey (1 tbsp), mustard (1 tsp), salt (½ tsp) and pepper (¼ tsp). Whisk in the olive oil (¼ cup).</li>
 									<li>In a large bowl, massage the kale (1 bunch) with dressing (2 tbsp) for 1–2 minutes, until softened and dark green.</li>
 									<li>Add the farro (1 cup), quinoa (1 cup) and shaved fennel (1 bulb). Toss with more dressing to taste.</li>
 									<li>Fold in the strawberries (1 cup) and walnuts (½ cup). Top with the avocado (1 whole) and fennel fronds.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1024,7 +1210,9 @@
 							<p class="meta">Serves 4 · recreated from @thedaleyplate&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Beets</p>
 								<ul>
 									<li>2 lbs golden beets (about 6 medium), trimmed</li>
@@ -1042,13 +1230,17 @@
 									<li>3 oz sliced prosciutto (~6 slices, ¾ cup torn)</li>
 									<li>1 cup pea shoots or fresh mint leaves</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Rub the beets (2 lbs) with olive oil (1 tbsp), wrap in foil and set on a sheet pan. Roast 50–60 minutes, until a knife slides in easily.</li>
 									<li>When cool enough to handle, rub off the skins. Slice the beets into ¼&quot; rounds.</li>
 									<li>In a large bowl, whisk the remaining olive oil (2 tbsp), sumac (1½ tsp), pepper (¼ tsp), orange zest (1 tsp), orange juice (3 tbsp), maple syrup (2 tsp) and salt (½ tsp). Toss the beets in it while still warm.</li>
 									<li>Arrange the beets on a platter. Tear the burrata (8 oz, ~1 cup) and prosciutto (3 oz, ~6 slices) over the top. Scatter with the pea shoots or mint (1 cup) and spoon over any dressing left in the bowl.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1059,7 +1251,9 @@
 							<p class="meta">Serves 4–5 · 45 minutes · dishingouthealth.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Salad</p>
 								<ul>
 									<li>1 lb broccoli florets (8 heaping cups)</li>
@@ -1081,7 +1275,9 @@
 									<li>3 tbsp extra-virgin olive oil</li>
 									<li>Black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. On a large sheet pan, toss the broccoli (1 lb) with the olive oil (2 tbsp), salt and pepper. Spread over two-thirds of the pan. Put the bacon (6 oz, ~1 cup) and shallots (2 whole) on the rest.</li>
 									<li>Roast 30 minutes, tossing at 20 minutes, until the broccoli is charred at the edges and the bacon is crisp.</li>
@@ -1089,6 +1285,8 @@
 									<li>Whisk the mayonnaise (2 tbsp), lemon juice (1 tbsp), miso (2 tsp), anchovy paste (½ tsp), Worcestershire (¼ tsp) and garlic (1 clove). Whisk in the olive oil (3 tbsp) and pepper.</li>
 									<li>Toss the broccoli, bacon and shallots with the dressing. Top with the panko and pecorino (¼ cup).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1099,7 +1297,9 @@
 							<p class="meta">Serves 6 · 35 minutes · from @dianemorrisey&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Salad</p>
 								<ul>
 									<li>1 cup quinoa</li>
@@ -1123,13 +1323,17 @@
 									<li>¼ tsp salt</li>
 									<li>¼ tsp black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Bring the quinoa (1 cup) and broth (2 cups) to a boil. Cover and simmer 15 minutes. Rest 5 minutes off the heat, fluff and let cool.</li>
 									<li>Whisk the olive oil (½ cup), vinegar (1 tbsp), orange juice (2 tbsp), orange zest (1 orange), maple syrup (3 tbsp), garlic (1 clove), salt (¼ tsp) and pepper (¼ tsp).</li>
 									<li>In a large bowl, combine the quinoa, cherries (2 cups), cucumbers (1 cup), scallions (½ cup), pistachios (⅓ cup), arugula (2 handfuls), parsley (¼ cup) and mint (¼ cup).</li>
 									<li>Toss with the vinaigrette and serve.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1140,7 +1344,9 @@
 							<p class="meta">Serves 4 · recreated from Tom Walton&#x27;s @cheftomwalton dish; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Salad</p>
 								<ul>
 									<li>1 small head broccoli, cut into florets</li>
@@ -1163,7 +1369,9 @@
 									<li>1 small garlic clove, grated</li>
 									<li>¼ tsp kosher salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. On two sheet pans, toss the broccoli (1 head), cauliflower (½ head) and cabbage (¼ head) with the olive oil (3 tbsp) and salt (1 tsp). Roast 25–30 minutes, turning once, until charred at the edges.</li>
 									<li>Warm the ras el hanout (1½ tsp) in the olive oil (¼ cup) in a small pan over low, 1 minute. Off the heat, whisk in the vinegar (1 tbsp), lemon juice (1 tbsp), honey (1 tbsp), garlic (1 clove) and salt (¼ tsp).</li>
@@ -1171,6 +1379,8 @@
 									<li>Fry the halloumi (8 oz, ~2 cups) in a dry nonstick skillet over medium-high 1–2 minutes per side, until golden.</li>
 									<li>Fold in the herbs (1 cup). Top with the halloumi, almonds (⅓ cup) and the rest of the dressing.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1181,7 +1391,9 @@
 							<p class="meta">Serves 6 · 35 minutes · dishingouthealth.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Salad</p>
 								<ul>
 									<li>5 ears corn, husked</li>
@@ -1206,7 +1418,9 @@
 									<li>¼ tsp black pepper</li>
 									<li>1 small shallot, cut into thin rings (3–4 tbsp)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the oil (1 tbsp) in a cast-iron skillet over medium-high. Cook corn (3 ears) 4 minutes, then turn every 3 minutes, about 12 minutes in all, until charred in spots. Let cool.</li>
 									<li>Whisk the olive oil (3 tbsp), vinegar (3 tbsp), mayonnaise (2 tbsp), garlic (1 clove), sumac (¾ tsp), salt (¼ tsp) and pepper (¼ tsp). Stir in the shallot (1 whole).</li>
@@ -1214,6 +1428,8 @@
 									<li>In a large bowl, combine the corn, avocados (2 whole), jalapeño (1 whole), basil (¼ cup), mint (3 tbsp), pepitas (¼ cup) and cotija (3–4 tbsp).</li>
 									<li>Gently toss with the dressing, salt (½ tsp) and pepper (¼ tsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1224,7 +1440,9 @@
 							<p class="meta">Serves 4–6 · theoriginaldish.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Squash and Salad</p>
 								<ul>
 									<li>1 butternut squash (about 2¾ lbs)</li>
@@ -1245,7 +1463,9 @@
 									<li>1 tbsp water</li>
 									<li>¼ cup vegetable oil</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. Peel the squash (2¾ lbs) until no white remains. Halve lengthwise and scoop out the seeds. On a sheet pan, coat generously with olive oil and season. Roast cut side down 20 minutes.</li>
 									<li>Meanwhile, heat olive oil (2 tsp) in a 2-qt saucepan over medium. Fry the sage (6 leaves) about 1 minute, until crisp, and remove. Cook the shallot (1 large) in the oil a few minutes, until caramelized. Season with salt.</li>
@@ -1255,6 +1475,8 @@
 									<li>Coat a skillet with olive oil over medium heat. Toast the pecans (4 oz, ~1 cup) a couple of minutes. Add the maple syrup (3 tbsp) and a pinch of salt and simmer about 3 minutes, until reduced.</li>
 									<li>Toss the arugula (2 oz, ~3 cups) with half the vinaigrette. Top with the squash, pecans, goat cheese (4 oz, ~1 cup), sage, remaining vinaigrette and flaky salt.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1265,7 +1487,9 @@
 							<p class="meta">Serves 4–6 · 2 hours 15 minutes · howsweeteats.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Tomatoes and Salad</p>
 								<ul>
 									<li>2 pints cherry or grape tomatoes, halved</li>
@@ -1290,7 +1514,9 @@
 									<li>¼ tsp black pepper</li>
 									<li>½ cup extra-virgin olive oil</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 300°F. On a parchment-lined sheet pan, toss the tomatoes (2 pints) with the olive oil (1 tbsp), garlic (1 clove), sugar (½ tbsp), salt (½ tsp), pepper (½ tsp) and thyme (½ tsp).</li>
 									<li>Roast 1½–2 hours, tossing every 30 minutes, until shriveled and caramelized.</li>
@@ -1298,6 +1524,8 @@
 									<li>Whisk the lemon juice (3 tbsp), vinegar (2 tbsp), honey (1½ tbsp), garlic (2 cloves), salt (¼ tsp) and pepper (¼ tsp). Stream in the olive oil (½ cup), whisking.</li>
 									<li>Combine the cooled farro (2 cups), tomatoes, feta (½ cup), pine nuts and herbs (¼ cup). Toss with some of the dressing (¼ cup). Season to taste and add more dressing if needed.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1311,7 +1539,9 @@
 							<p class="meta">Serves 4 · brooklyndelhi.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1–2 tbsp oil or butter</li>
 									<li>8 oz cremini or baby bella mushrooms, sliced (~3 cups)</li>
@@ -1325,7 +1555,9 @@
 									<li>Chopped cilantro</li>
 									<li>To serve: plain yogurt, achaar or mango chutney, and rice or naan</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the oil or butter (1–2 tbsp) in a large skillet over medium-high. Add the mushrooms (8 oz, ~3 cups) and cook about 10 minutes, until cooked down. Flip them halfway and otherwise leave them alone so they brown. Season with salt.</li>
 									<li>Pour in the korma sauce (1 jar). Add the water (¼ cup) to the empty jar, cap, shake, and pour that in too.</li>
@@ -1333,6 +1565,8 @@
 									<li>Stir in coconut milk or cream to taste. Top with cilantro.</li>
 									<li>Serve over rice or with naan, with a dollop of yogurt and some achaar or mango chutney.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1343,7 +1577,9 @@
 							<p class="meta">Serves 2–3 · recreated from @cabagges.world&#x27;s post; ingredients and amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Hot Pot</p>
 								<ul>
 									<li>½ medium napa cabbage (about 1½ lbs)</li>
@@ -1362,7 +1598,9 @@
 									<li>1&quot; piece ginger, thinly sliced</li>
 									<li>Ponzu and sliced scallions, for dipping</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Layer the cabbage leaves (½ cabbage) and meat (12 oz, ~1½ cups) like a stack of sandwiches. Cut the stacks into 2&quot; pieces.</li>
 									<li>Pack the pieces upright around the edge of a donabe or Dutch oven, working toward the center. Tuck in the ginger (1&quot; piece).</li>
@@ -1371,6 +1609,8 @@
 									<li>Cover and bring to a boil over medium heat. Lower and simmer 12–15 minutes, until the cabbage is tender and the meat is fully cooked.</li>
 									<li>Serve from the pot with ponzu and scallions for dipping. Add the rice or udon to the leftover broth.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1381,7 +1621,9 @@
 							<p class="meta">Serves 2 generously · from @sophiewyburd&#x27;s caption; method written for this card</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Stew</p>
 								<ul>
 									<li>4 sausages</li>
@@ -1401,7 +1643,9 @@
 									<li>¼ cup grated parmesan (20 g)</li>
 									<li>1 lemon, zested and juiced</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat a little olive oil in a wide pot over medium. Brown the sausages (4 whole) all over, 8–10 minutes. Set aside.</li>
 									<li>Cook the leek (1 whole) in the same pot 8 minutes, until soft. Add the garlic (2 cloves) and thyme for 1 minute.</li>
@@ -1409,6 +1653,8 @@
 									<li>Meanwhile, toast the breadcrumbs (½ cup) in a skillet with olive oil until golden. Off the heat, stir in the lemon zest (1 lemon) and parmesan (¼ cup).</li>
 									<li>Stir the spinach (7 oz, ~7 cups) into the stew until wilted. Add the crème fraîche (2 tbsp) and lemon juice to taste. Season and top with the crumbs.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1419,7 +1665,9 @@
 							<p class="meta">Serves 4 · 30 minutes · must-love-garlic.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Soup</p>
 								<ul>
 									<li>2 tbsp butter</li>
@@ -1441,7 +1689,9 @@
 									<li>Black pepper</li>
 									<li>Sour cream and crusty bread, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Melt the butter (2 tbsp) in a large pot over medium heat. Cook the mushrooms (1 lb), shallot (1 whole) and garlic (1 tbsp) 2 minutes.</li>
 									<li>Stir in the salt (1 tsp), dill (½ tsp), paprika (½ tsp), thyme (¼ tsp) and pepper.</li>
@@ -1449,6 +1699,8 @@
 									<li>Cover and simmer over medium 20 minutes, until the couscous is tender and chewy.</li>
 									<li>Stir in the half-and-half (½ cup). Serve with sour cream and crusty bread.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1459,7 +1711,9 @@
 							<p class="meta">Serves 4–6 · recreated from Sarah DiGregorio&#x27;s New York Times dish; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Stew</p>
 								<ul>
 									<li>2 lbs boneless, skinless chicken thighs</li>
@@ -1482,7 +1736,9 @@
 									<li>3 scallions, sliced</li>
 									<li>Crusty bread or rice, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Season the chicken (2 lbs) with salt (1½ tsp) and pepper (½ tsp). Heat the oil (2 tbsp) in a Dutch oven over medium-high and brown 3–4 minutes per side. Set aside.</li>
 									<li>Lower to medium. Cook the onion (1 whole) 5 minutes, until soft. Add the garlic (5 cloves), pepper flakes (¼ tsp) and flour (2 tbsp) and stir 1 minute.</li>
@@ -1491,6 +1747,8 @@
 									<li>On low heat, stir in the cream cheese (4 oz, ~½ cup) and parmesan (½ cup) until melted. Add the lemon juice (1 tbsp) and season to taste.</li>
 									<li>Top with the scallions (3 whole) and more parmesan. Serve with bread or rice.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1501,7 +1759,9 @@
 							<p class="meta">Serves 10 · 1 hour 20 minutes · tastesbetterfromscratch.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Roux &amp; Vegetables</p>
 								<ul>
 									<li>1 cup flour, plus more if needed</li>
@@ -1522,7 +1782,9 @@
 									<li>2 cups shrimp, raw or pre-cooked</li>
 									<li>Hot cooked rice, for serving</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>For the roux, cook the flour (1 cup) and oil (⅔ cup) in a large, heavy stock pot over medium-low heat 30–45 minutes, stirring constantly, until dark as chocolate and soft like cookie dough. Don&#x27;t let it burn. Add a little more flour or oil if needed.</li>
 									<li>In a separate skillet over medium-high, brown the sausage (12 oz, ~2½ cups) in one layer, 2–3 minutes on the first side, then flip and brown the other. Set aside on a plate.</li>
@@ -1531,6 +1793,8 @@
 									<li>Bring to a boil over medium heat and boil 5–7 minutes, until the vegetables are slightly tender, skimming any foam. Stir in the Cajun seasoning (1–2 tbsp), to taste. If the shrimp (2 cups) is raw, add it now and cook 2 minutes.</li>
 									<li>Add the chicken (meat from 1 bird), sausage and, if pre-cooked, the shrimp (2 cups). Taste and adjust with salt, pepper, Cajun seasoning or more bone broth (2–4 cups left). Serve warm over rice. Even better the next day.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1541,7 +1805,9 @@
 							<p class="meta">Serves 4 · 1 hour · dishingouthealth.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Stew</p>
 								<ul>
 									<li>2 tbsp extra-virgin olive oil</li>
@@ -1569,7 +1835,9 @@
 									<li>½ tsp kosher salt, plus more for the water</li>
 									<li>2 tsp chopped fresh rosemary</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Cut the potatoes (1 lb) and parsnips (1 lb) into equal chunks. Cover with cold water in a large pot and salt generously. Bring to a boil, then simmer 20–30 minutes, until fork tender.</li>
 									<li>Meanwhile, heat the oil (2 tbsp) in a large skillet over medium. Cook the onion (1 whole), cremini (8 oz, ~3 cups) and shiitakes (8 oz, ~3 cups) about 8 minutes, until the onion is soft and the mushrooms are golden.</li>
@@ -1578,6 +1846,8 @@
 									<li>Whisk the broth (2 cups), flour (2 tbsp) and soy sauce (2 tbsp), then pour into the pan. Simmer 6–7 minutes, until thickened. Stir in the lentils (1 cup), remove the thyme stems and reduce to low.</li>
 									<li>Drain the potatoes and parsnips and return to the hot pot. Add the milk (½ cup), butter (2 tbsp), salt (½ tsp) and rosemary (2 tsp). Mash thoroughly and season to taste. Serve the stew over the mash.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1591,8 +1861,12 @@
 							<p class="meta">Our cooking notes · carryover cooking</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
-								<h4>Steps</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Press every part of the steak with a protein press so no spots end up undercooked.</li>
 									<li>Keep oil between the pan and the steak at all times. Move the steak around as needed.</li>
@@ -1600,6 +1874,8 @@
 									<li>Pull the steak off the heat at 105°F. It keeps cooking as it rests.</li>
 									<li>Let it rest until it comes up to 125°F for medium rare.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1610,7 +1886,9 @@
 							<p class="meta">Serves 2 · 20 minutes · from @kalememaybe&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 tbsp olive oil</li>
 									<li>8 oz white mushrooms, sliced (~3 cups)</li>
@@ -1623,13 +1901,17 @@
 									<li>Chopped parsley and dill</li>
 									<li>Salt and black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the olive oil (1 tbsp) in a large skillet over medium-high. Cook the white mushrooms (8 oz, ~3 cups) and oyster mushrooms (3½ oz, ~1½ cups) until soft and browned. Season with salt and pepper.</li>
 									<li>Lower to medium and add the butter (1 tbsp). Push the mushrooms aside to make room for the eggs.</li>
 									<li>Crack in the eggs (4 whole) and sprinkle with half the parmesan (2 tbsp). Cook a few minutes, until the whites are set and the yolks are still runny.</li>
 									<li>Off the heat, top with the rest of the parmesan (2 tbsp), parsley and dill.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1640,7 +1922,9 @@
 							<p class="meta">Serves 3 · 50 minutes, plus 1 hour to marinate · themodernnonna.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>8 bone-in, skin-on chicken thighs</li>
 									<li>2 tbsp olive oil</li>
@@ -1653,13 +1937,17 @@
 									<li>1½ tbsp dried oregano</li>
 									<li>6 garlic cloves, unpeeled</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>In a baking dish, combine the chicken (8 thighs), olive oil (2 tbsp), yogurt (¼ cup), lemon juice (2 lemons), salt (½ tbsp), pepper (¾ tsp) and oregano (1½ tbsp). Massage into the chicken.</li>
 									<li>Tuck in the garlic (6 cloves) and the squeezed lemon shells. Cover and chill at least 1 hour or overnight.</li>
 									<li>Heat oven to 400°F. Bake uncovered 45–60 minutes, until golden and 165°F inside.</li>
 									<li>For crispier skin, broil the last few minutes. Watch closely.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1670,7 +1958,9 @@
 							<p class="meta">Makes about 30 rings · 45 minutes · crowdedkitchen.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Squash and Crust</p>
 								<ul>
 									<li>2 delicata squash, cut into ½&quot; rings, seeds removed</li>
@@ -1688,7 +1978,9 @@
 									<li>½ cup finely shredded low-moisture mozzarella</li>
 									<li>4 tsp Great North Maple Garlic seasoning</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Line two sheet pans with parchment. Toss the squash (2 whole) with the olive oil (2 tbsp) and seasoning (1 tbsp).</li>
 									<li>Soak the breadcrumbs (½ cup) in the milk (⅓ cup) until it looks like thick oatmeal.</li>
@@ -1697,6 +1989,8 @@
 									<li>Press filling (1½ tbsp each) into the center of each ring. Top with a sage leaf (30 leaves in all).</li>
 									<li>Bake 22–24 minutes, swapping the pans halfway, until the squash is tender and the parmesan is browned at the edges. Cool a few minutes.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1707,7 +2001,9 @@
 							<p class="meta">Serves 2 · 25 minutes · from @madebythewa&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Garlic Rice</p>
 								<ul>
 									<li>3–4 garlic cloves, minced</li>
@@ -1728,7 +2024,9 @@
 									<li>Salt and black pepper</li>
 									<li>Sesame seeds</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>For the rice, fry the garlic (3–4 cloves) in a little oil until browned. Set aside.</li>
 									<li>Scramble the egg (1 whole) in the same pan. Add the rice (2 cups), soy sauce (1–2 tbsp), salt and pepper and stir-fry until hot. Stir the garlic back in.</li>
@@ -1737,6 +2035,8 @@
 									<li>Return the chicken and simmer, turning, until glazed and 165°F inside.</li>
 									<li>Slice the chicken, set over the rice and spoon on the sauce. Top with sesame seeds.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1747,7 +2047,9 @@
 							<p class="meta">Serves 4 · recreated from @thomas_straker&#x27;s post; ingredients and amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Chicken</p>
 								<ul>
 									<li>4 skin-on chicken breasts (bone-in or boneless)</li>
@@ -1766,7 +2068,9 @@
 									<li>1 tbsp lemon juice</li>
 									<li>¼ cup chopped parsley</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Pat the chicken (4 breasts) dry and season with the salt (1½ tsp) and pepper (½ tsp).</li>
 									<li>Heat the oil (2 tbsp) in a large ovenproof skillet over medium-high. Sear skin side down 6–8 minutes, until deep golden. Flip and roast in the oven 12–20 minutes, until 165°F. Rest on a plate.</li>
@@ -1774,6 +2078,8 @@
 									<li>Add the shallot (1 whole) and garlic (3 cloves) for 2 minutes. Pour in the wine (½ cup) and reduce by half. Add the bone broth (1 cup) and simmer 4–5 minutes, until reduced by half.</li>
 									<li>Off the heat, swirl in the rest of the butter (4 tbsp) a piece at a time. Stir in the lemon juice (1 tbsp) and parsley (¼ cup). Season and spoon over the chicken.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1784,7 +2090,9 @@
 							<p class="meta">Serves 6 · 1 hour 5 minutes · pillsbury.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Crust and Sauce</p>
 								<ul>
 									<li>1 box refrigerated pie crusts (14.1 oz, 2 crusts)</li>
@@ -1801,7 +2109,9 @@
 									<li>2½ cups shredded cooked chicken or turkey</li>
 									<li>2 cups frozen mixed vegetables, thawed</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Let the pie crusts (2 crusts) sit at room temperature 15 minutes. Heat oven to 425°F.</li>
 									<li>Press one crust (1 crust) into an ungreased 9&quot; glass pie plate, letting the extra hang over the edge.</li>
@@ -1811,6 +2121,8 @@
 									<li>Lay the second crust (1 crust) on top. Fold its edge under the bottom crust, press to seal and flute. Cut a few slits in the top.</li>
 									<li>Bake 15 minutes, then cover the crust edge with foil. Bake 15–25 minutes more, until golden and the filling is at least 165°F. Let stand 5 minutes.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1821,7 +2133,9 @@
 							<p class="meta">Serves 2 · 30 minutes · christieathome.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Tofu</p>
 								<ul>
 									<li>12 oz extra-firm tofu, drained (~2 cups cubed)</li>
@@ -1842,7 +2156,9 @@
 									<li>½ tbsp cornstarch</li>
 									<li>½ cup water</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Whisk the garlic (2 cloves), soy sauce (1 tbsp), dark soy sauce (1 tbsp), oyster sauce (1 tbsp), Shaoxing wine (1 tsp), sugar (1 tsp), vinegar (1 tsp), cornstarch (½ tbsp) and water (½ cup).</li>
 									<li>Pat the tofu (12 oz, ~2 cups) dry and cut into ¾&quot; cubes. Gently coat in the cornstarch (½–¾ cup) in small batches.</li>
@@ -1850,6 +2166,8 @@
 									<li>Pour the sauce into the pan and simmer until thickened.</li>
 									<li>Toss in the tofu until coated. Off the heat, top with the green onion (1 whole) and sesame seeds (1 tsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1860,7 +2178,9 @@
 							<p class="meta">Serves 2 · theoriginaldish.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>¾ lb sea scallops, side muscle removed</li>
 									<li>Kosher salt</li>
@@ -1880,7 +2200,9 @@
 									<li>½ cup roughly chopped walnuts</li>
 									<li>2 tbsp capers</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Pat the scallops (¾ lb) dry and leave at room temperature about 15 minutes.</li>
 									<li>Melt the butter (4 tbsp) in a 2-qt saucepan over medium heat. Add the lemon slices (1 lemon) in an even layer and caramelize both sides until golden and tender. On low, add the chardonnay (2 tbsp), lemon zest (1 tsp), lemon juice (2 tbsp) and honey (1 tbsp).</li>
@@ -1889,6 +2211,8 @@
 									<li>Add the olive oil (1 tbsp), chard (1 bunch) and a pinch of salt to the pan. Sauté quickly until wilted.</li>
 									<li>Plate the greens and scallops, spoon the sauce over, and finish with black pepper.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1899,7 +2223,9 @@
 							<p class="meta">Serves 2 · 25 minutes · from @kalememaybe&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Shakshouka</p>
 								<ul>
 									<li>2 tbsp butter or olive oil</li>
@@ -1921,7 +2247,9 @@
 									<li>¼ cup grated parmesan</li>
 									<li>¼ cup extra-virgin olive oil</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Blend the walnuts (¼ cup), basil (2 cups), garlic (2 cloves), lemon zest (1 lemon), parmesan (¼ cup) and olive oil (¼ cup) into a pesto. You&#x27;ll use 3–4 tbsp here.</li>
 									<li>Heat the butter (2 tbsp) in a skillet over medium. Cook the shallot (1 whole), cumin (1 tsp), Aleppo pepper (½ tsp), salt and black pepper 3–4 minutes.</li>
@@ -1929,6 +2257,8 @@
 									<li>Make four wells and crack in the eggs (4 whole). Cover and cook 5–10 minutes, until the whites are set.</li>
 									<li>Dot with more pesto (1–2 tbsp). Top with feta, dill and Aleppo pepper. Serve with lemon.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1939,7 +2269,9 @@
 							<p class="meta">Serves 4 · 20 minutes · simplehomeedit.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Beef and Toppings</p>
 								<ul>
 									<li>1 tbsp light olive oil or neutral oil</li>
@@ -1962,7 +2294,9 @@
 									<li>1 tsp brown sugar</li>
 									<li>½ tsp Chinese five-spice (optional)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Mix the hoisin (3 tbsp), soy sauce (1 tbsp), dark soy sauce (1 tbsp), vinegar (1 tbsp), brown sugar (1 tsp) and five-spice (½ tsp).</li>
 									<li>Heat the oil (1 tbsp) in a large, heavy pan over high. Break up the beef (1 lb) across the pan. Leave it alone 5–6 minutes, until browned with crisp edges. Flip, break up and cook 1–2 minutes more, until cooked through.</li>
@@ -1971,6 +2305,8 @@
 									<li>Stir in the cornstarch mixture (1 tsp cornstarch, 2 tbsp water). Cook 30–60 seconds, until the sauce clings to the beef.</li>
 									<li>Serve over rice with the cucumbers (2 whole), scallions (2 whole), sesame seeds and sesame oil (1 tsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -1981,7 +2317,9 @@
 							<p class="meta">Serves 4 · 45 minutes · onceuponachef.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Chicken</p>
 								<ul>
 									<li>1½ lbs boneless, skinless chicken breasts, pounded ¼&quot; thick, or tenderloins</li>
@@ -2002,7 +2340,9 @@
 									<li>2 tsp chopped fresh thyme</li>
 									<li>2 tbsp chopped parsley (optional)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Shake the flour (3 tbsp), salt (¾ tsp), pepper (¼ tsp) and chicken (1½ lbs) in a zip-top bag until coated.</li>
 									<li>Heat the oil (1 tbsp) and butter (2 tbsp) in a large skillet over medium-high. Stainless steel browns best.</li>
@@ -2011,6 +2351,8 @@
 									<li>Add the bone broth (⅔ cup), Marsala (⅔ cup), cream (⅔ cup), thyme (2 tsp), salt (¼ tsp) and pepper (⅛ tsp). Scrape up the browned bits. Bring to a boil, then gently boil over medium 10–15 minutes, until reduced by half. It thickens only at the very end.</li>
 									<li>Return the chicken and its juices. Simmer on low 2–3 minutes, until the chicken is hot and reaches 165°F. Top with parsley (2 tbsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2021,7 +2363,9 @@
 							<p class="meta">Serves 4 · 30 minutes · @marblecountercook, after @zaynab_issa</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Beef</p>
 								<ul>
 									<li>1.1 lbs ground beef, 15% fat (500 g)</li>
@@ -2044,7 +2388,9 @@
 									<li>½ tsp salt</li>
 									<li>Pita or rice, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Mix the beef (1.1 lbs), onion (1 whole), garlic (4 cloves), salt (1 tsp), paprika (1 tsp), allspice (½ tsp), cayenne (½ tsp), black pepper (½ tsp) and cardamom (¼ tsp).</li>
 									<li>Heat a large pan over medium-high until very hot. Add the beef in small chunks. Leave undisturbed 6–9 minutes, until deeply browned.</li>
@@ -2052,6 +2398,8 @@
 									<li>Stir together the yogurt (1½ cups), cucumbers (2 whole), mint (3 tbsp), garlic (1 clove) and salt (½ tsp).</li>
 									<li>Spread the yogurt on a platter and top with the beef. Drizzle with pomegranate molasses and scatter with mint. Serve with pita or rice.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2062,7 +2410,9 @@
 							<p class="meta">Serves 5 (20 mini meatballs) · 1 hour · dishingouthealth.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1½ lbs eggplant, in 1&quot; cubes (about 2 medium)</li>
 									<li>6 tbsp extra-virgin olive oil, divided</li>
@@ -2080,7 +2430,9 @@
 									<li>½ cup whole-milk ricotta</li>
 									<li>Crusty bread, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 375°F. In a 13x9&quot; baking dish, toss the eggplant (1½ lbs) with olive oil (3 tbsp) and the salt (¾ tsp). Bake 30 minutes, tossing halfway. Cool 15–20 minutes. Leave the oven on.</li>
 									<li>Pulse the eggplant in a food processor 10–12 times, until finely chopped. Add the breadcrumbs (1 cup plus 2 tbsp), parmesan (⅓ cup), parsley (¼ cup), egg and yolk (1 of each), garlic (3 cloves), pepper (½ tsp) and onion powder (½ tsp). Pulse until well combined.</li>
@@ -2089,6 +2441,8 @@
 									<li>Spread the marinara (24 oz, ~3 cups) in the same baking dish. Add the meatballs and dollops of ricotta (½ cup).</li>
 									<li>Bake 15–18 minutes, until the sauce bubbles. Garnish with parsley and parmesan. Serve with crusty bread.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2099,7 +2453,9 @@
 							<p class="meta">Serves 4 · recreated from @feedtheswimmers&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Squash Purée</p>
 								<ul>
 									<li>1 small butternut squash (about 2 lbs), peeled and cubed</li>
@@ -2119,7 +2475,9 @@
 									<li>2 tbsp cold butter</li>
 									<li>Salt and black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. On a sheet pan, toss the squash (2 lbs) with olive oil (2 tbsp) and salt (½ tsp). Roast 30–35 minutes, turning once, until tender with browned edges.</li>
 									<li>Blend the squash with the butter (2 tbsp) and warm stock (¼ cup) until smooth. Thin with more stock if needed, season, and keep warm.</li>
@@ -2128,6 +2486,8 @@
 									<li>On medium heat, cook the shallot (1 whole) 1 minute. Add the cider (1 cup) and vinegar (1 tbsp), scraping up the browned bits. Boil 6–8 minutes, until syrupy and reduced to about ⅓ cup. Off the heat, swirl in the cold butter (2 tbsp).</li>
 									<li>Spoon the purée onto plates. Top with the scallops, pan sauce and crispy sage.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2138,7 +2498,9 @@
 							<p class="meta">Serves 4 · 20 minutes · dishedbykate.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Tacos</p>
 								<ul>
 									<li>3 scallions, thinly sliced</li>
@@ -2163,7 +2525,9 @@
 									<li>Chili oil or chili crisp</li>
 									<li>Sesame seeds</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Save a little of the scallions (3 whole) and cilantro (1 handful) for topping. Mix the rest with the pork (1 lb), garlic (3 cloves), ginger (1&quot; piece), soy sauce (2 tbsp), sesame oil (1 tbsp), fish sauce (2 tsp), black vinegar (1 tbsp) and pepper.</li>
 									<li>Toss the cucumber (1 whole) with the rice vinegar (1 tbsp) and salt (½ tsp). Set aside.</li>
@@ -2171,6 +2535,8 @@
 									<li>Heat a drizzle of olive oil in a large nonstick skillet over medium-high. Lay the tortillas in meat side down and press firmly with a spatula. Cook 4 minutes, flip, and cook 1 minute more. Cover with foil to keep warm and repeat.</li>
 									<li>Top with the cucumber, saved herbs, sesame seeds, dipping sauce and chili oil.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2181,7 +2547,9 @@
 							<p class="meta">Serves 4 · 30 minutes · servingdumplings.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>4 chicken fillets</li>
 									<li>1½ tsp salt, divided</li>
@@ -2203,7 +2571,9 @@
 									<li>Red pepper flakes, to serve</li>
 									<li>2 tbsp chopped chives</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Season the chicken (4 fillets) with the salt (1 tsp), pepper (1 tsp), smoked paprika (1 tsp) and garlic powder (1 tsp).</li>
 									<li>Heat the oil (2 tbsp) in a nonstick skillet over medium-high. Cook the chorizo (5.5 oz, ~1 cup) 3 minutes, until it starts to crisp. Add the corn (9 oz, ~1½ cups) and cook 5 minutes, until golden brown. Add half the garlic (1 clove) for 30 seconds. Stir in the oregano (1 tsp), salt (½ tsp) and some pepper. Remove, leaving the fat behind.</li>
@@ -2212,6 +2582,8 @@
 									<li>Return the chicken and its juices. Cook about 5 minutes, until cooked through. Thin with milk if needed and adjust the salt.</li>
 									<li>Top with the corn and chorizo, red pepper flakes and chives (2 tbsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2222,7 +2594,9 @@
 							<p class="meta">Serves 4 · 40 minutes, plus 1 hour to rest the batter (optional) · adapted from justonecookbook.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Pancakes</p>
 								<ul>
 									<li>1 cup all-purpose flour</li>
@@ -2245,7 +2619,9 @@
 									<li>Kewpie mayonnaise</li>
 									<li>Bonito flakes, aonori and chopped scallions</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Mix the flour (1 cup), salt (¼ tsp), sugar (¼ tsp) and baking powder (½ tsp). Stir in the dashi (¾ cup). For fluffier pancakes, chill 1 hour or overnight.</li>
 									<li>Core the cabbage (½ head), slice ½&quot; thick, then mince. Wash and dry very well.</li>
@@ -2255,6 +2631,8 @@
 									<li>Stir the sugar (3 tbsp), oyster sauce (¼ cup), ketchup (½ cup) and Worcestershire (7 tbsp) until dissolved. Brush over the pancakes.</li>
 									<li>Zigzag with mayonnaise. Top with bonito flakes, aonori and scallions.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2265,7 +2643,9 @@
 							<p class="meta">Serves 4–6 · 1 hour 35 minutes · Magnolia Table cookbook</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 tbsp salted butter</li>
 									<li>¼–½ cup finely chopped onion, to taste</li>
@@ -2281,7 +2661,9 @@
 									<li>¼ tsp black pepper</li>
 									<li>2 tbsp ketchup</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 350°F.</li>
 									<li>Melt the butter (2 tbsp) in a large skillet over medium-low. Cook the onion (¼–½ cup) about 5 minutes, until translucent. Take off the heat and let cool.</li>
@@ -2291,6 +2673,8 @@
 									<li>Bake about 1 hour, until firm and 170°F inside. Let stand 10 minutes before slicing.</li>
 									<li>Keep leftovers covered in the fridge for up to 4 days.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2301,7 +2685,9 @@
 							<p class="meta">Serves 5–6 · 1 hour 15 minutes, plus 2 hours to cool the brine and 12–24 hours to brine · recipetineats.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Brine</p>
 								<ul>
 									<li>2 quarts cold water</li>
@@ -2324,7 +2710,9 @@
 									<li>2 tbsp olive oil</li>
 									<li>Salt and pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>In a pot that will fit the chicken, combine a third of the water (~2⅔ cups), salt (⅓ cup), lemons (2 whole), parsley (10 sprigs), thyme (7 sprigs), rosemary (2 sprigs), bay (5 leaves), honey (¼ cup), garlic (6 cloves) and peppercorns (1 tbsp). Boil 1 minute, stirring to dissolve the salt.</li>
 									<li>Off the heat, add the remaining water (~5⅓ cups). Cool 30 minutes, then chill 1½ hours. The brine must be completely cold before the chicken goes in, for food safety.</li>
@@ -2335,6 +2723,8 @@
 									<li>Turn the oven down to 350°F. Roast 50–60 minutes, until 165°F where the leg meets the thigh, or the juices run clear. At 45 minutes, brush with the remaining butter, and rotate the pan if browning unevenly.</li>
 									<li>Move out of the pan, cover loosely with foil and rest 10–15 minutes. Serve with a tiny drizzle of the pan juices; they&#x27;re salty.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2345,7 +2735,9 @@
 							<p class="meta">Serves 4–6 · 1½ hours · Carolina Gelen, carolinagelen.substack.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Marinade</p>
 								<ul>
 									<li>1 tbsp fennel seeds</li>
@@ -2368,7 +2760,9 @@
 									<li>1 cup orange juice</li>
 									<li>Flaky salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Crush the fennel seeds (1 tbsp) and coriander seeds (1 tbsp). Rub the sugar (¼ cup), salt (1 tbsp) and orange zest (2 oranges) together until bright orange. Mix in the seeds, sage (1 tbsp), tarragon (2 tbsp), mustard (2 tsp) and olive oil (¼ cup).</li>
 									<li>Pat the chicken (1 whole) dry. Cut out the spine with shears, turn breast side up and press flat. Spread with the marinade. Let sit while you prep, or chill uncovered overnight.</li>
@@ -2378,6 +2772,8 @@
 									<li>Uncover and bake 30–40 minutes more, basting every 10 minutes, until 165°F. Cover dark spots with foil.</li>
 									<li>Carve and serve with the fruit, vegetables and pan juices. Top with flaky salt and fennel fronds.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2388,7 +2784,9 @@
 							<p class="meta">Serves 4–6 · 3½ hours · from @hotoffthestoever&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Beef and Aromatics</p>
 								<ul>
 									<li>2–3 lbs boneless short ribs or chuck</li>
@@ -2408,7 +2806,9 @@
 									<li>¾ cup plus 1 tbsp sake (200 ml)</li>
 									<li>1 tbsp cornstarch and 2 tbsp water, to thicken (optional)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 325°F. Season the ribs (2–3 lbs) with salt and pepper. Sear in oil in a Dutch oven over medium-high until browned all over. Set aside.</li>
 									<li>Cook the garlic (3 cloves), ginger (2–3 tbsp) and scallions (4 whole) 2–3 minutes. Pour in the sake (¾ cup plus 1 tbsp) and scrape the pot.</li>
@@ -2417,6 +2817,8 @@
 									<li>Take out the ribs and simmer the sauce until reduced. To thicken it faster, stir in the cornstarch (1 tbsp) mixed with the water (2 tbsp). Return the ribs and coat.</li>
 									<li>Serve over rice or mashed potatoes.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2427,7 +2829,9 @@
 							<p class="meta">Serves 6 · 4 hours · wellfedbaker.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Pork and Aromatics</p>
 								<ul>
 									<li>3 lbs pork butt (shoulder), in 3&quot; cubes</li>
@@ -2448,7 +2852,9 @@
 									<li>1 tsp chili powder</li>
 									<li>1 tsp black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Salt the pork (3 lbs) with the kosher salt (2 tsp). Rest 30 minutes. Heat oven to 300°F.</li>
 									<li>Heat the oil (2 tbsp) in a large Dutch oven over medium. Brown the pork on all sides, 4–5 minutes per side, in batches so the pot isn&#x27;t crowded.</li>
@@ -2458,6 +2864,8 @@
 									<li>Set the top rack 6–8&quot; below the broiler and heat the broiler. Shred the pork on a sheet pan with two forks and toss with the reduced liquid.</li>
 									<li>Broil about 8 minutes, until as crispy as you like.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2468,7 +2876,9 @@
 							<p class="meta">Serves 4 · 1½ hours roasting, plus 1–2 hours to chill the glaze · The Lost Kitchen cookbook</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Glaze</p>
 								<ul>
 									<li>2 cups apple cider</li>
@@ -2490,7 +2900,9 @@
 									<li>Olive oil</li>
 									<li>Salt and pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Boil the cider (2 cups) in a medium nonreactive saucepan over medium until reduced to 1 cup. Add the honey (½ cup), vinegar (¼ cup), mustard (1 tbsp) and butter (½ tbsp) and cook 5 minutes.</li>
 									<li>Stir in the chili powder (½ tsp), pepper flakes (¼ tsp) and pie spice (¼ tsp). Take off the heat, cool to room temperature, then chill 1–2 hours or overnight, until cold.</li>
@@ -2501,6 +2913,8 @@
 									<li>Brush with some of the glaze. Roast uncovered about 1½ hours, basting with more glaze every 10 minutes, until the leg reads 175°F. Rest 20 minutes.</li>
 									<li>Serve with parsnip puree, sautéed greens or rice.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2511,7 +2925,9 @@
 							<p class="meta">Serves 6 · 45 minutes, plus 10 minutes or more to marinate · cafedelites.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Chicken Marinade</p>
 								<ul>
 									<li>28 oz boneless, skinless chicken thighs, cut into bite-size pieces (~3½ cups)</li>
@@ -2544,7 +2960,9 @@
 									<li>¼ cup water, if needed</li>
 									<li>4 tbsp chopped cilantro</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Mix the chicken (28 oz, ~3½ cups), yogurt (1 cup), garlic (1½ tbsp), ginger (1 tbsp), garam masala (2 tsp), turmeric (1 tsp), cumin (1 tsp), Kashmiri chili (1 tsp) and salt (1 tsp). Marinate 10 minutes to 1 hour, or overnight.</li>
 									<li>Heat the oil (2 tbsp) in a large pot over medium-high. Brown the chicken in batches, 3 minutes per side. Set aside.</li>
@@ -2553,6 +2971,8 @@
 									<li>Stir in the cream (1¼ cups) and sugar (1 tsp). Add the chicken and its juices. Cook 8–10 minutes, until cooked through and bubbling. Thin with water (¼ cup) if needed.</li>
 									<li>Top with the cilantro (4 tbsp). Serve with rice and naan.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2563,7 +2983,9 @@
 							<p class="meta">Serves 8–10 · 7 hr 10 min · carlsbadcravings.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Beef and Sauce</p>
 								<ul>
 									<li>3–4 lbs beef chuck roast</li>
@@ -2589,7 +3011,9 @@
 									<li>¼–½ tsp red pepper flakes</li>
 									<li>1 bay leaf</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the oil (1 tbsp) in a large cast-iron skillet over medium-high heat. Brown the roast (3–4 lbs) on all sides, holding it with tongs or two forks. Move it to the slow cooker.</li>
 									<li>Pour in the broth (1 can, ~2 cups), balsamic vinegar (½ cup), soy sauce (⅓ cup), ketchup (1 cup), honey (½ cup), brown sugar (½ cup), Dijon (1 tbsp) and liquid smoke (1 tbsp).</li>
@@ -2599,6 +3023,8 @@
 									<li>Meanwhile, shred the beef and return it to the slow cooker. Stir in as much of the thickened sauce as you like, and add pepper to taste.</li>
 									<li>Serve in sandwiches or over rice or potatoes.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2609,7 +3035,9 @@
 							<p class="meta">Serves 4 · theoriginaldish.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Meatballs</p>
 								<ul>
 									<li>2 oz fresh Italian bread, diced (~1½ cups)</li>
@@ -2640,7 +3068,9 @@
 									<li>¼ cup grated parmesan, plus more to serve</li>
 									<li>Black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 450°F. Line a sheet pan with parchment and oil it lightly. In a large bowl, soak the bread (2 oz, ~1½ cups) in the warm water (½ cup) for at least 5 minutes.</li>
 									<li>Melt the butter (2 tbsp) in a 12&quot; skillet over medium heat. Soften the minced shallot (1 whole) and garlic (4 cloves), about 1 minute. Stir in the granulated garlic (1 tsp) and crushed red pepper (¼ tsp), then turn off the heat.</li>
@@ -2650,6 +3080,8 @@
 									<li>Add the cream (⅓ cup), spinach (2 oz, ~2 cups) and parmesan (¼ cup). Stir until wilted and melted. Salt to taste and discard the thyme.</li>
 									<li>Spoon the meatballs over the orzo. Top with the crisp sage, black pepper and extra parmesan.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2663,7 +3095,9 @@
 							<p class="meta">Serves 1 · 20 minutes · from @geniuseatss&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>3½ oz dried pasta (100 g)</li>
 									<li>1 cup cubed pancetta or guanciale</li>
@@ -2676,7 +3110,9 @@
 									<li>¼ cup grated parmesan (25 g)</li>
 									<li>1 tbsp black pepper, or to taste</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Boil the pasta (3½ oz) in salted water until al dente. Save a cup of the pasta water.</li>
 									<li>Meanwhile, heat the olive oil (1 tbsp) in a pan over medium. Cook the pancetta (1 cup) until golden.</li>
@@ -2684,6 +3120,8 @@
 									<li>Add the hot pasta to the paste off the heat. Toss fast, adding splashes of pasta water until creamy.</li>
 									<li>Toss in the pancetta. Adjust with more pasta water, cheese or pepper and serve right away.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2694,7 +3132,9 @@
 							<p class="meta">Serves 2 · 20 minutes · from @geniuseatss&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>7 oz spaghetti (200 g)</li>
 									<li>5 garlic cloves, minced</li>
@@ -2709,7 +3149,9 @@
 									<li>2 tbsp soy sauce</li>
 									<li>Splash of pasta water</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Boil the spaghetti (7 oz) in salted water 10–12 minutes, until al dente. Save some pasta water.</li>
 									<li>Mix the chili oil (2 tbsp), honey (2 tbsp), soy sauce (2 tbsp) and a splash of pasta water.</li>
@@ -2717,6 +3159,8 @@
 									<li>Add the pasta and toss until coated. Stir in the parmesan (½ cup) and chives.</li>
 									<li>Serve topped with an egg yolk if using (1 per bowl), more parmesan and chili oil.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2727,7 +3171,9 @@
 							<p class="meta">Serves 2 · 20 minutes · justonecookbook.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Beef and Rice</p>
 								<ul>
 									<li>½ lb thinly sliced beef, such as ribeye</li>
@@ -2744,7 +3190,9 @@
 									<li>3 tbsp soy sauce</li>
 									<li>1 tbsp sugar, or to taste</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Freeze the beef (½ lb) for 10 minutes so it is easier to cut. Thinly slice the onion (½ onion). Slice the green onion (1 whole) thinly on the diagonal. Cut the beef into 3&quot; wide pieces.</li>
 									<li>In a large, cold frying pan with the heat off, stir the dashi (½ cup), sake (2 tbsp), mirin (2 tbsp), soy sauce (3 tbsp) and sugar (1 tbsp) until the sugar dissolves.</li>
@@ -2753,6 +3201,8 @@
 									<li>Sprinkle on the green onion, cover and cook 1 more minute.</li>
 									<li>Divide the rice (3⅓ cups) between 2 large bowls and drizzle with some of the pan sauce. Top with the beef and onion, more sauce if you like, and pickled red ginger.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2763,7 +3213,9 @@
 							<p class="meta">Serves 4–6 · about 1 hour · our own recipe</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Rice and Salmon</p>
 								<ul>
 									<li>2¼ cups short-grain white rice (3 rice cooker cups)</li>
@@ -2777,7 +3229,9 @@
 									<li>½ tsp salt</li>
 									<li>Chicken bone broth, to the 3-cup line (about 2 cups)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Rinse the rice (2¼ cups) until the water runs mostly clear. Drain well and put it in the rice cooker pot.</li>
 									<li>Add the soy sauce (3 tbsp), sake (1 tbsp), mirin (1 tbsp) and salt (½ tsp).</li>
@@ -2786,6 +3240,8 @@
 									<li>Cook on the white rice or mixed rice setting. When it finishes, keep the lid closed for 10 minutes. The salmon should flake easily and reach 145°F.</li>
 									<li>Take off any skin and check for bones. Flake the salmon and gently fold it through the rice.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2796,7 +3252,9 @@
 							<p class="meta">Serves 2–3 · recreated from @notorious_foodie&#x27;s dish; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1½ lbs small, firm zucchini, sliced into ⅛&quot; rounds</li>
 									<li>1 cup olive oil, for frying</li>
@@ -2810,7 +3268,9 @@
 									<li>1 tbsp butter (optional)</li>
 									<li>Salt and black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Pat the zucchini (1½ lbs) dry. Heat the olive oil (1 cup) in a deep pan to 340°F. Fry in batches 4–5 minutes, until golden at the edges. Drain, salt and scatter with a few basil leaves. Strain and save the oil. Let the zucchini rest at least 30 minutes.</li>
 									<li>Boil the spaghetti (9 oz) in lightly salted water until 2 minutes short of al dente. Save 2 cups pasta water.</li>
@@ -2819,6 +3279,8 @@
 									<li>Take off the heat and wait 30 seconds. Add the provolone (5 oz, ~1½ cups), parmesan (¼ cup) and butter (1 tbsp) a little at a time, tossing hard with splashes of pasta water, until creamy. High heat makes the cheese clump.</li>
 									<li>Fold in the torn basil. Top with the rest of the zucchini and pepper.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2829,7 +3291,9 @@
 							<p class="meta">Serves 4–6 · 20 minutes · Allrecipes, via aol.com; some amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Pasta</p>
 								<ul>
 									<li>1 lb pasta</li>
@@ -2848,7 +3312,9 @@
 									<li>Chopped parsley</li>
 									<li>Salt and black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Boil the pasta (1 lb) in salted water until al dente. Drain, saving a little pasta water.</li>
 									<li>Heat the olive oil (2 tbsp) in a large skillet over medium. Cook the onion (½ onion) and garlic (3 cloves) until soft.</li>
@@ -2857,6 +3323,8 @@
 									<li>Add the crushed red pepper (¼ tsp), parmesan (½ cup), lemon zest (1 lemon) and lemon juice to taste.</li>
 									<li>Toss in the pasta until coated. Loosen with pasta water if needed. Top with parsley and more parmesan.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2867,7 +3335,9 @@
 							<p class="meta">Serves 6 · recreated from @kellyandottolenghi&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Rice</p>
 								<ul>
 									<li>2 cups Thai sticky (glutinous) rice</li>
@@ -2885,7 +3355,9 @@
 									<li>1 tbsp sesame seeds</li>
 									<li>¼ tsp flaky salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Rinse the rice (2 cups) until the water runs clear. Cover with plenty of cold water and soak at least 4 hours or overnight. Drain.</li>
 									<li>Line a steamer with damp cheesecloth. Spread in the rice and sprinkle with the salt (½ tsp). Steam, covered, over simmering water 20–25 minutes, flipping the rice over halfway, until tender and chewy. Keep covered.</li>
@@ -2894,6 +3366,8 @@
 									<li>Add the cilantro stems (½ cup), peanuts (⅓ cup), sesame seeds (1 tbsp) and flaky salt (¼ tsp). Cook 1–2 minutes, until golden and crisp.</li>
 									<li>Spoon the topping and its oil over the rice. Serve with the lime wedges (1 lime).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2904,7 +3378,9 @@
 							<p class="meta">Serves 4 · 45 minutes · Melissa Clark, New York Times, via staradvertiser.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>4 tbsp unsalted butter</li>
 									<li>¾ cup thinly sliced shallots (2–3), or onion or leek</li>
@@ -2921,7 +3397,9 @@
 									<li>2 tbsp grated parmesan, plus more to serve</li>
 									<li>½ cup whole-milk ricotta (optional)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Melt the butter (4 tbsp) in a medium Dutch oven or 12&quot; skillet over medium heat. Cook 3–4 minutes, swirling, until the foam subsides, the solids turn golden brown and it smells nutty. Watch that it doesn&#x27;t burn.</li>
 									<li>Stir in the shallots (¾ cup) and cook about 2 minutes, until slightly softened. Add the squash (3 cups), sage (1 tbsp), a large pinch of salt, the pepper (¼ tsp) and red pepper flakes (¼ tsp). Cook 12–17 minutes, until the squash is golden at the edges and starting to soften.</li>
@@ -2929,6 +3407,8 @@
 									<li>Off the heat, stir in the parmesan (2 tbsp). Add salt and a squeeze of lemon juice if needed.</li>
 									<li>Dollop with the ricotta (½ cup) and finish with more parmesan, black pepper, red pepper flakes and sage.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2939,7 +3419,9 @@
 							<p class="meta">Serves 4 · 40 minutes · howsweeteats.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 tbsp olive oil</li>
 									<li>1 sweet onion, diced</li>
@@ -2957,7 +3439,9 @@
 									<li>⅓ cup finely grated parmesan</li>
 									<li>Fresh herbs, like parsley, for topping</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Warm the olive oil (1 tbsp) in a large skillet or Dutch oven over medium heat. Add the onion (1 whole) and garlic (4 cloves) with a pinch of salt and pepper.</li>
 									<li>Add the squash (2 cups) and another pinch of salt and pepper. Cook 5–6 minutes, until it starts to soften.</li>
@@ -2966,6 +3450,8 @@
 									<li>Lower to a simmer, cover, and cook 15 minutes, until the orzo is plump and has absorbed the stock. If it isn&#x27;t done, give it a few more minutes. If it&#x27;s cooked but too wet, uncover and cook 5 minutes, stirring often.</li>
 									<li>Stir in the parmesan (⅓ cup). Top with fresh herbs and serve.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -2976,7 +3462,9 @@
 							<p class="meta">Serves 4 · 50–60 minutes · Magnolia Table cookbook</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>4 cups bone broth (one 32 oz box)</li>
 									<li>5 tbsp salted butter</li>
@@ -2993,7 +3481,9 @@
 									<li>Kosher salt and black pepper</li>
 									<li>2 tbsp finely chopped flat-leaf parsley</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the bone broth (4 cups) in a saucepan and keep it at a bare simmer over low heat.</li>
 									<li>In a wide, shallow saucepan, melt butter (4 tbsp) over medium-low. Cook the leeks (2 cups) about 5 minutes, stirring often, until tender. Stir in the garlic (2 cloves) for 30 seconds.</li>
@@ -3004,6 +3494,8 @@
 									<li>Divide among bowls. Top with the parsley (2 tbsp) and more parmesan and serve right away.</li>
 									<li>For a vegetarian version, use vegetable broth. For a meatier meal, stir in shredded rotisserie chicken.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3014,7 +3506,9 @@
 							<p class="meta">Serves 4 · 35 minutes · from @recipeincaption&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Pasta and Sauce</p>
 								<ul>
 									<li>8 oz spaghetti</li>
@@ -3036,7 +3530,9 @@
 									<li>1 tsp black pepper</li>
 									<li>Chopped parsley</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the butter (2 tbsp) and olive oil (1 tbsp) in a large pan over medium. Cook the onion (1 whole) 15–20 minutes, stirring, until golden and jammy. Add a splash of water if it sticks.</li>
 									<li>Meanwhile, boil the spaghetti (8 oz) in salted water until al dente. Save some pasta water.</li>
@@ -3044,6 +3540,8 @@
 									<li>Pour in the cream (1 cup) and simmer a few minutes, until slightly thick. Stir in the parmesan (½ cup).</li>
 									<li>Toss in the spaghetti, loosening with pasta water. Top with parsley and more chili crisp.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3054,7 +3552,9 @@
 							<p class="meta">Serves 4 · recreated from @byolyvv&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Chicken and Orzo</p>
 								<ul>
 									<li>1½ lbs boneless, skinless chicken thighs, cut into bite-size pieces</li>
@@ -3076,7 +3576,9 @@
 									<li>½ cup grated parmesan</li>
 									<li>3 cups baby spinach</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Toss the chicken (1½ lbs) with the paprika (1 tsp), oregano (1 tsp), salt (1 tsp) and pepper (½ tsp).</li>
 									<li>Heat the tomato oil (2 tbsp) in a deep skillet over medium-high. Brown the chicken 5–6 minutes. Set aside.</li>
@@ -3085,6 +3587,8 @@
 									<li>Cover and cook on medium-low 10–12 minutes, stirring often, until the orzo is tender and the chicken is 165°F. Add a splash of water if it gets dry.</li>
 									<li>Stir in the cream (½ cup), parmesan (½ cup) and spinach (3 cups) until wilted. Rest 2 minutes and serve.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3095,7 +3599,9 @@
 							<p class="meta">Serves 2 · 2 hours 45 minutes · from @noholiving&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Congee</p>
 								<ul>
 									<li>½ cup brown rice</li>
@@ -3113,7 +3619,9 @@
 									<li>Togarashi</li>
 									<li>Sliced scallions</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Toast the rice (½ cup) in a dry pot over low heat, stirring, until nutty and a shade darker. Rinse and drain.</li>
 									<li>Return the rice to the pot with the bone broth (1 quart) and miso (1 tsp). Bring to a boil.</li>
@@ -3121,6 +3629,8 @@
 									<li>Fry the eggs (2 whole) in neutral oil. When nearly done, add a splash of soy sauce and let it bubble around them. Sprinkle with sesame seeds.</li>
 									<li>Ladle the congee into bowls. Top with the eggs, ginger scallion sauce, sesame oil, togarashi and scallions.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3131,7 +3641,9 @@
 							<p class="meta">Serves 6 · recreated from Sam Way&#x27;s @samseats dish; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Onions and Crumbs</p>
 								<ul>
 									<li>3 large yellow onions, thinly sliced</li>
@@ -3154,7 +3666,9 @@
 									<li>6 oz sharp cheddar, grated (~1½ cups)</li>
 									<li>Salt and black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Cook the onions (3 whole) in the butter (3 tbsp) and oil (1 tbsp) with the salt (½ tsp) over medium-low 40–50 minutes, stirring, until deep golden. Add the thyme (2 tsp) and wine (¼ cup) and cook off. Add the stock (½ cup) and reduce until jammy.</li>
 									<li>Heat oven to 400°F. Boil the pasta (1 lb) in salted water 2 minutes short of al dente. Drain.</li>
@@ -3163,6 +3677,8 @@
 									<li>Fold in the pasta and onions. Spread in a 9x13&quot; dish. Top with the rest of the Gruyère (2 oz, ~½ cup), the buttered crumbs (1½ cups) and the rest of the thyme (1 tsp).</li>
 									<li>Bake 20 minutes, until bubbling and golden.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3176,7 +3692,9 @@
 							<p class="meta">Serves 2–3 · 5 minutes · from @vernahungrybanana&#x27;s caption; method written for this card</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 head sweetheart (pointed) cabbage, shredded</li>
 									<li>1 tbsp oil</li>
@@ -3189,13 +3707,17 @@
 									<li>2 tbsp sweet soy sauce, or 2 tbsp light soy sauce plus ½ tsp sugar</li>
 									<li>1 tbsp vegan oyster sauce</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the oil (1 tbsp) in a wok or large skillet over high heat. Stir-fry the garlic (3 cloves) and chili (1 whole) about 20 seconds, until fragrant.</li>
 									<li>Add the cabbage (1 head) and salt (½ tsp). Toss 2–3 minutes, until wilted at the edges but still crisp.</li>
 									<li>Add the sweet soy sauce (2 tbsp) and oyster sauce (1 tbsp). Toss 1 minute, until glossy.</li>
 									<li>Off the heat, stir in the sesame oil (1 tbsp) and serve.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3206,7 +3728,9 @@
 							<p class="meta">Serves 4 · 25 minutes · zenaskitchen.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Eggplant</p>
 								<ul>
 									<li>4 medium eggplants</li>
@@ -3219,7 +3743,9 @@
 									<li>3 tbsp mirin</li>
 									<li>3 tbsp sugar</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Halve the eggplants (4 whole) lengthwise. Score the flesh in a crosshatch, about halfway deep.</li>
 									<li>Heat oil in a large skillet over medium-high. Cook the eggplants skin side down 8–10 minutes. Flip and cook 3–5 minutes, until soft and golden.</li>
@@ -3227,6 +3753,8 @@
 									<li>Set the eggplants cut side up on a lined sheet pan and brush with the glaze. Broil on high about 5 minutes, until bubbling and caramelized. Watch closely.</li>
 									<li>Serve over rice.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3237,7 +3765,9 @@
 							<p class="meta">Serves 4 · 15 minutes · from @kalememaybe&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 peaches, cut into wedges</li>
 									<li>Olive oil spray</li>
@@ -3250,7 +3780,9 @@
 									<li>Black pepper and crushed red pepper</li>
 									<li>Prosciutto and toasted pine nuts, to dress it up (optional)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat a grill pan over medium-high. Spray the peaches (2 whole) with olive oil.</li>
 									<li>Grill a few minutes per side, until grill marks form. Move to a plate.</li>
@@ -3258,6 +3790,8 @@
 									<li>Drizzle with olive oil and honey. Finish with basil, black pepper and crushed red pepper.</li>
 									<li>To dress it up (optional), tear prosciutto over the top and scatter with toasted pine nuts.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3268,7 +3802,9 @@
 							<p class="meta">Serves 2–3 · 25 minutes · from @healthbycaroline&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 jar (24 oz) butter beans, or 2 cans, drained (~2½ cups)</li>
 									<li>1 onion, finely chopped</li>
@@ -3281,7 +3817,9 @@
 									<li>¼ cup crème fraîche</li>
 									<li>Salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Boil the peas (1½ cups) 4 minutes. Drain and rinse under cold water.</li>
 									<li>Blend half the peas (¾ cup) with the lemon juice (1 lemon) and a pinch of salt until smooth. Add a splash of water if needed.</li>
@@ -3289,6 +3827,8 @@
 									<li>Add the beans (~2½ cups), then the pea purée. Warm a couple of minutes.</li>
 									<li>Stir in the rest of the peas (¾ cup) and the crème fraîche (¼ cup) for a couple of minutes. Finish with the mint (¼ cup).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3299,7 +3839,9 @@
 							<p class="meta">Serves 6 · recreated from @mollyjeanadams&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>3 lbs sweet potatoes, peeled and cut into 1½&quot; chunks</li>
 									<li>1 tsp kosher salt, plus more for the water</li>
@@ -3311,7 +3853,9 @@
 									<li>12 fresh sage leaves, torn</li>
 									<li>½ tsp crushed red pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Put the sweet potatoes (3 lbs) in a large pot, cover with cold water and salt it well. Bring to a boil, then simmer 15–20 minutes, until very tender.</li>
 									<li>Drain well and return to the hot pot for 1–2 minutes to steam off extra water.</li>
@@ -3320,6 +3864,8 @@
 									<li>Mash the sweet potatoes with the salt (1 tsp), pepper (¼ tsp) and about two-thirds of the brown butter until smooth.</li>
 									<li>Swirl into a bowl and spoon the remaining butter, garlic and sage over the top.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3330,7 +3876,9 @@
 							<p class="meta">Serves 4 as a side · 25 minutes · from @amysheppardfood&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>7 oz shallots, sliced lengthwise (~2 cups)</li>
 									<li>2 garlic cloves, minced</li>
@@ -3344,13 +3892,17 @@
 									<li>⅔ cup grated sharp cheddar (70 g)</li>
 									<li>Salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat a little oil in a large pan over medium. Cook the shallots (7 oz, ~2 cups) 7 minutes, until soft and golden.</li>
 									<li>Add the garlic (2 cloves), nutmeg (1 pinch) and pepper (½ tsp) for 2 minutes.</li>
 									<li>Add the spinach (14 oz, ~14 cups). Cover and cook about 5 minutes, until wilted. Press out and pour off the extra liquid.</li>
 									<li>Stir in the cream (¾ cup plus 1 tbsp), cheddar (⅔ cup) and salt. Heat gently until melted and creamy.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3361,7 +3913,9 @@
 							<p class="meta">Serves 2 · 30 minutes · hungryhappens.net</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 large zucchini</li>
 									<li>3 tbsp olive oil</li>
@@ -3375,7 +3929,9 @@
 									<li>Salt, to taste</li>
 									<li>Lemon wedges and tzatziki, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 420°F. Line a sheet pan with parchment.</li>
 									<li>Cut the zucchini (2 whole) into medium-thick sticks. In a large bowl, toss with the olive oil (3 tbsp) until coated.</li>
@@ -3383,6 +3939,8 @@
 									<li>Spread on the pan so the sticks don&#x27;t touch. Bake 25 minutes, until crispy.</li>
 									<li>Serve hot with plenty of lemon and the tzatziki.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3393,7 +3951,9 @@
 							<p class="meta">Serves 6 · 50 minutes · idigcarrots.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>3 large honeynut squash, halved and seeded</li>
 									<li>Avocado oil spray</li>
@@ -3405,13 +3965,17 @@
 									<li>2½ tbsp maple syrup</li>
 									<li>1 tbsp chopped fresh rosemary</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. Spray the squash (3 whole) with avocado oil and season with salt. Roast cut side up 40 minutes, until tender and browned.</li>
 									<li>Whip the butter (½ cup) 1–1½ minutes, until fluffy. Add the maple syrup (2½ tbsp) and whip 1–2 minutes more.</li>
 									<li>Spoon the maple butter over the hot squash so it melts.</li>
 									<li>Top with the walnuts (½ cup) and rosemary (1 tbsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3422,7 +3986,9 @@
 							<p class="meta">Serves 6–8 as a side · food52.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>3 bunches broccoli rabe</li>
 									<li>½ lb sharp cheddar, grated</li>
@@ -3432,7 +3998,9 @@
 									<li>1½ tsp kosher salt</li>
 									<li>1 tsp freshly ground black pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 375°F.</li>
 									<li>Work through the broccoli rabe one bunch at a time (3 bunches total). Chop the stems thinly and the leaves roughly, then wash and spin dry. Pile into a 9x13&quot; baking dish. It will look like far too much, but it cooks down.</li>
@@ -3440,6 +4008,8 @@
 									<li>Set the dish on a sheet pan to catch spills. Bake 60–75 minutes, until the cheese starts to blister and brown, the greens are tender throughout and crispy on top, and the cream has thickened slightly.</li>
 									<li>Cool about 10 minutes before serving.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3450,7 +4020,9 @@
 							<p class="meta">Serves 4 · 45 minutes · from @shredhappens&#x27;s caption; pepper, cheese and nut amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Peppers</p>
 								<ul>
 									<li>1½ lbs mini sweet peppers or Jimmy Nardello peppers</li>
@@ -3466,13 +4038,17 @@
 									<li>Lemon basil or regular basil</li>
 									<li>Good balsamic vinegar</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 450°F. Leave the peppers (1½ lbs) whole, or halve and seed them.</li>
 									<li>On a sheet pan, toss the peppers with the olive oil (¼ cup), garlic powder (1 tsp), salt, pepper and truffle seasoning.</li>
 									<li>Roast 17–20 minutes. Flip, add a little more salt and oil, and roast 15–17 minutes more, until soft and charred in spots.</li>
 									<li>Plate the peppers and tear the burrata (8 oz, ~1 cup) over them. Top with the walnuts (¼ cup), basil and a drizzle of balsamic.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3483,7 +4059,9 @@
 							<p class="meta">Serves 4 · 55 minutes · from @cheftomwalton&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Squash</p>
 								<ul>
 									<li>1 medium butternut squash, peeled and halved</li>
@@ -3498,7 +4076,9 @@
 									<li>2 scallions, thinly sliced</li>
 									<li>1 packet toasted seaweed snacks, crumbled</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. Scoop out the squash seeds (1 squash).</li>
 									<li>Lay each half flat side down with a chopstick along each side. Slice across every ¼&quot;. The chopsticks stop the knife from cutting all the way through.</li>
@@ -3506,6 +4086,8 @@
 									<li>Brush with the barbecue sauce (⅓ cup) and roast 5 minutes more, until sticky.</li>
 									<li>Drizzle with mayonnaise. Top with the sesame seeds (2 tbsp), scallions (2 whole) and seaweed (1 packet).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3516,7 +4098,9 @@
 							<p class="meta">Serves 3–4 · Emma Laperruque, food52.com · measured by feel, as written</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>Potatoes, any kind</li>
 									<li>Salt and black pepper (a heavy hand)</li>
@@ -3527,7 +4111,9 @@
 									<li>Garlic powder, never fresh garlic (a lot)</li>
 									<li>Dried rosemary (just a little)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Bring a pot of water to a boil. Peel the potatoes or leave the skins on. Cut into big chunks, not small cubes.</li>
 									<li>Salt the boiling water well. Boil the potatoes until a fork meets just a little resistance.</li>
@@ -3536,6 +4122,8 @@
 									<li>Toss. The seasoned oil should taste good to you, so adjust as you like. Spread in an even layer, cut sides down.</li>
 									<li>Roast until really browned and really crispy, stirring with a spatula halfway through. Best hot, but good warm too.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3546,7 +4134,9 @@
 							<p class="meta">Serves 2 · 20 minutes · from @jona_won&#x27;s caption; method written for this card</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Pancakes</p>
 								<ul>
 									<li>1 cup Korean pancake mix</li>
@@ -3565,13 +4155,17 @@
 									<li>½ tbsp white vinegar</li>
 									<li>Pinch of sugar</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Stir the pancake mix (1 cup), sugar (1 tsp) and water (about ¾ cup) into a loose batter. Fold in the shrimp (3–4 whole), kimchi (½ cup), chives (1 bunch) and carrot (1 small piece). The batter should just coat everything.</li>
 									<li>Heat a generous layer of peanut oil in a nonstick skillet over medium-high. Spread in half the batter, thin and even.</li>
 									<li>Cook 3–4 minutes, until the bottom is crisp and golden. Flip, add a little more oil and cook 3–4 minutes more, until the shrimp is opaque. Repeat with the rest.</li>
 									<li>Mix the chili crunch (1 heaping tbsp), soy sauce (1 tbsp), vinegar (½ tbsp) and sugar (1 pinch). Cut the pancakes into pieces and serve with the sauce.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3582,7 +4176,9 @@
 							<p class="meta">Serves 4 · recreated from @kalememaybe&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1½ lbs medium carrots, peeled</li>
 									<li>1 tbsp olive oil</li>
@@ -3597,7 +4193,9 @@
 									<li>2 tbsp chopped fresh dill</li>
 									<li>1 pinch flaky salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. Halve any thick carrots lengthwise.</li>
 									<li>On a sheet pan, toss the carrots (1½ lbs) with the olive oil (1 tbsp), salt (½ tsp) and pepper (¼ tsp). Spread in a single layer. Roast 20 minutes.</li>
@@ -3605,6 +4203,8 @@
 									<li>Pour the honey butter over the carrots and turn to coat. Roast 8–12 minutes more, until tender and caramelized at the edges. Watch closely, since honey burns quickly.</li>
 									<li>Move to a plate with the pan juices. Top with the pistachios (2 tbsp), chives (1 tbsp), dill (2 tbsp) and flaky salt (1 pinch).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3615,7 +4215,9 @@
 							<p class="meta">Serves 4 · 25 minutes · bakerita.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 tbsp olive oil</li>
 									<li>2 medium leeks, white and light green parts, cleaned and thinly sliced</li>
@@ -3632,7 +4234,9 @@
 									<li>1 lemon, zested and juiced</li>
 									<li>Chopped chives and red pepper flakes (optional)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the oil (2 tbsp) in a large skillet over medium. Cook the leeks (2 medium) 5–7 minutes, until soft and lightly caramelized.</li>
 									<li>Add the garlic (3 cloves), thyme (1 tsp dried), salt (about 1 tsp) and pepper. Cook 30 seconds, until fragrant.</li>
@@ -3642,6 +4246,8 @@
 									<li>Top with chives and red pepper flakes, if using. Serve warm with crusty bread, rice or a green salad.</li>
 									<li>Keeps 4 days in the fridge or 3 months in the freezer.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3652,7 +4258,9 @@
 							<p class="meta">Serves 2–4 · 35 minutes · from @gayanefood&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Eggplant</p>
 								<ul>
 									<li>7–8 mini eggplants, or 2–3 medium</li>
@@ -3670,7 +4278,9 @@
 									<li>3 tbsp olive oil</li>
 									<li>1 tbsp chopped cilantro</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F.</li>
 									<li>Halve the eggplants (7–8 mini or 2–3 medium). Cut medium ones into wedges. Brush with olive oil and lay cut side down on a sheet pan.</li>
@@ -3678,6 +4288,8 @@
 									<li>Mix the ginger (1 tsp), chili (1 tsp), garlic (1 clove), honey (1 tsp), vinegar (1 tbsp), olive oil (3 tbsp) and cilantro (1 tbsp).</li>
 									<li>Spoon the dressing over the hot eggplant and serve with rice.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3688,7 +4300,9 @@
 							<p class="meta">Serves 2 · recreated from @food52&#x27;s photo by @kalememaybe; ingredients and amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 medium sweet potatoes</li>
 									<li>2 tbsp olive oil, divided</li>
@@ -3702,7 +4316,9 @@
 									<li>1 tsp water, to thin the harissa</li>
 									<li>1 tbsp chopped chives</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Prick the sweet potatoes (2 medium) all over with a fork and set on a foil-lined sheet pan. Bake 45–60 minutes, until very soft.</li>
 									<li>Near the end, heat olive oil (1 tbsp) in a nonstick skillet over medium. Cook the garlic (1 clove) 30 seconds. Add the greens (4 cups) and a pinch of salt and cook 2–3 minutes, until wilted. Move to a plate.</li>
@@ -3710,6 +4326,8 @@
 									<li>Stir the harissa (2 tsp) with the water (1 tsp).</li>
 									<li>Split the potatoes lengthwise, fluff the insides with a fork and season. Fill each with greens and a fried egg. Drizzle with the harissa and sprinkle with chives (1 tbsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3720,7 +4338,9 @@
 							<p class="meta">Serves 4 · 1 hour · from @sebscrispyclub&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 cabbage, cut into 4–5 wedges</li>
 									<li>2 onions, sliced</li>
@@ -3735,13 +4355,17 @@
 									<li>⅓ cup crumbled blue cheese (50 g)</li>
 									<li>Chopped nuts and parsley, to top (optional)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Cook the onions (2 whole) in olive oil with a pinch of salt over medium until soft and golden. Spread in a baking dish.</li>
 									<li>In the same pan, sear the cabbage wedges (4–5 wedges), pressing down, until deep golden on both cut sides. Season with salt and pepper and set on the onions.</li>
 									<li>Pour over the cream (¾ cup plus 1 tbsp) and stock (⅔ cup). Top with the Gruyère (1 cup), blue cheese (⅓ cup) and thyme.</li>
 									<li>Bake 20–30 minutes, until bubbling and golden. Finish with nuts and parsley if you like.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3752,7 +4376,9 @@
 							<p class="meta">Serves 4 · 35 minutes · healthynibblesandbits.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Eggplant</p>
 								<ul>
 									<li>1 lb Chinese or Japanese eggplant</li>
@@ -3772,7 +4398,9 @@
 									<li>2 tsp sugar</li>
 									<li>½ tsp kosher salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Cut the eggplant (1 lb) into 2½–3&quot; lengths, then into sticks ¼–½&quot; thick.</li>
 									<li>Heat the oil (¾ cup) in a wok over medium-high to 350–360°F. Fry the eggplant in batches 1–2 minutes, flipping halfway. Shake off the oil and set aside. Pour off all but 2 tbsp oil.</li>
@@ -3782,6 +4410,8 @@
 									<li>Toss in the eggplant. Top with scallions and sesame seeds and serve with rice.</li>
 									<li>Lighter: coat the eggplant in 1½–2 tbsp oil instead, and air fry in batches at 350°F for 5–6 minutes.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3792,7 +4422,9 @@
 							<p class="meta">Serves 8 · 1 hour 5 minutes · spoonforkbacon.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 tbsp unsalted butter, softened</li>
 									<li>1–2 long sweet potatoes (about 2&quot; thick), peeled</li>
@@ -3807,7 +4439,9 @@
 									<li>1 garlic clove, minced</li>
 									<li>1 oz shredded gruyère (~¼ cup)</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Grease a 3-quart oval baking dish with the butter (1 tbsp).</li>
 									<li>Slice the sweet potatoes (1–2 whole), parsnips (3–4 whole) and beets (3–5 whole) into very thin rounds, ideally with a mandoline. Keep each in its own bowl.</li>
@@ -3816,6 +4450,8 @@
 									<li>Stand the slices up on a slant in rows: sweet potato, then parsnip, then beet. Repeat to make 6 rows. Season the top and sprinkle with the remaining parmesan (2 oz, ~½ cup).</li>
 									<li>Cover with foil and bake 30 minutes, until soft. Uncover, top with the gruyère (1 oz, ~¼ cup) and bake 18–20 minutes more, until fork tender, melted and lightly browned. Finish with thyme leaves.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3826,7 +4462,9 @@
 							<p class="meta">Serves 2 · about 30 minutes · from @kalememaybe&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Peppers</p>
 								<ul>
 									<li>16 oz mini sweet peppers (~4 cups)</li>
@@ -3847,7 +4485,9 @@
 									<li>2 tbsp apple cider vinegar</li>
 									<li>Salt, to taste</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 450°F. Toss the peppers (16 oz, ~4 cups) with a drizzle of olive oil and the salt (1 pinch). Spread on a baking sheet.</li>
 									<li>Bake 10 minutes. Flip and bake 10–15 minutes more, until soft and starting to char but not burnt.</li>
@@ -3855,6 +4495,8 @@
 									<li>Put the peppers in a bowl. Tear the burrata (1 ball, ~½ cup) over the top.</li>
 									<li>Drizzle with the chimichurri and finish with black pepper. You may have some chimichurri left over.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3865,7 +4507,9 @@
 							<p class="meta">Serves 4 · recreated from Melissa Clark&#x27;s New York Times dish; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Cabbage</p>
 								<ul>
 									<li>1 medium green cabbage (about 2 lbs), cut into 1&quot; wedges</li>
@@ -3884,7 +4528,9 @@
 									<li>¼ tsp red pepper flakes</li>
 									<li>1 tbsp lemon juice</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. Put the cabbage (1 head) on a sheet pan. Brush with olive oil (3 tbsp) and season with salt (¾ tsp) and pepper (½ tsp).</li>
 									<li>Roast 30–35 minutes, turning once halfway, until tender with dark, crisp edges.</li>
@@ -3893,6 +4539,8 @@
 									<li>Add the garlic (2 cloves) and pepper flakes (¼ tsp) for 30 seconds. Off the heat, stir in the lemon juice (1 tbsp).</li>
 									<li>Spoon the dressing over the cabbage. Top with the rest of the parmesan (¼ cup) and the dill (2 tbsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3903,7 +4551,9 @@
 							<p class="meta">Serves 6–8 · recreated from Alexa Weibel&#x27;s New York Times dish; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Mash</p>
 								<ul>
 									<li>3 lbs Yukon gold potatoes, peeled and cut into 1½&quot; chunks</li>
@@ -3920,7 +4570,9 @@
 									<li>¼ cup olive oil</li>
 									<li>2 tsp fresh thyme leaves</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Slice the top off the garlic (1 head), drizzle with olive oil (1 tsp) and wrap in foil. Roast 40–45 minutes, until soft. Squeeze out the cloves and mash to a paste.</li>
 									<li>Put the sliced garlic (6 cloves) and olive oil (¼ cup) in a small pan over medium-low heat. Stir 4–6 minutes, until pale golden. Lift the chips onto a paper towel. Save the oil.</li>
@@ -3928,6 +4580,8 @@
 									<li>Mash the potatoes with the butter (6 tbsp) and roasted garlic. Stir in the half-and-half (1 cup) a little at a time, then the salt (1½ tsp) and pepper (½ tsp).</li>
 									<li>Top with a little more butter, some of the garlic oil, the chips and the thyme (2 tsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3938,7 +4592,9 @@
 							<p class="meta">Serves 4 · lazycatkitchen.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Potatoes</p>
 								<ul>
 									<li>2 lbs small starchy potatoes, cooked and chilled</li>
@@ -3957,7 +4613,9 @@
 									<li>½ cup extra-virgin olive oil</li>
 									<li>Salt and pepper</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Boil the potatoes ahead, stopping 2–3 minutes before they are fully done, and chill them in the fridge. They brown best when cold.</li>
 									<li>Heat oven to 440°F. Brush a little oil under each potato (2 lbs total) on a large baking tray. Gently squash with a potato masher so they flatten but don&#x27;t fall apart. Brush the tops with oil.</li>
@@ -3966,6 +4624,8 @@
 									<li>Slowly blend in the olive oil (½ cup). Season with salt and pepper.</li>
 									<li>Serve the potatoes warm with coarse salt and a drizzle of pesto. Keep extra pesto airtight in the fridge.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -3976,7 +4636,9 @@
 							<p class="meta">Serves 4–6 · 1½ hours · Cook&#x27;s Illustrated, americastestkitchen.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Squash</p>
 								<ul>
 									<li>1 large butternut squash (2½–3 lbs)</li>
@@ -3992,7 +4654,9 @@
 									<li>⅓ cup pecans, toasted and coarsely chopped</li>
 									<li>2 tsp fresh thyme leaves</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Set an oven rack in the lowest position and heat oven to 425°F. Peel the squash (2½–3 lbs) deeply, about ⅛&quot;, until no white flesh or fibers remain. Halve lengthwise, scrape out the seeds, and slice crosswise ½&quot; thick.</li>
 									<li>Toss with the melted butter (3 tbsp), salt (½ tsp) and pepper (½ tsp). Arrange in a single layer on a rimmed baking sheet.</li>
@@ -4001,6 +4665,8 @@
 									<li>Meanwhile, stir the maple syrup (2 tbsp) and cayenne (1 pinch) together.</li>
 									<li>Move the squash to a platter and drizzle with the maple mixture. Top with the goat cheese (1½ oz, ⅓ cup), pecans (⅓ cup) and thyme (2 tsp). Serve warm or at room temperature.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4011,7 +4677,9 @@
 							<p class="meta">Serves 4–5 · 1 hour 25 minutes · from @camillechamignon&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>4 leeks, cut into 1¼&quot; pieces and washed</li>
 									<li>1¼ cups cream (300 ml)</li>
@@ -4026,13 +4694,17 @@
 									<li>Salt and black pepper</li>
 									<li>Butter, for the dish</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 350°F. Butter a baking dish and stand the leeks (4 whole) upright in it, packed tightly.</li>
 									<li>Mix the cream (1¼ cups), milk (⅔ cup), half the parmesan (2 oz, ~⅔ cup), mustard (1 tbsp), nutmeg (1 tsp), garlic (2 cloves), thyme (3 pinches), salt and pepper. Pour over the leeks.</li>
 									<li>Cover with foil and bake 50–60 minutes, until the leeks are tender.</li>
 									<li>Uncover, top with the rest of the parmesan (2 oz, ~⅔ cup) and raise the oven to 400°F. Bake 20 minutes, until golden.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4043,7 +4715,9 @@
 							<p class="meta">Serves 4 · recreated from @ottolenghi&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Pumpkin</p>
 								<ul>
 									<li>2 dried chipotle chiles (or ancho, for less heat)</li>
@@ -4065,7 +4739,9 @@
 									<li>¼ tsp salt</li>
 									<li>1 tsp chipotle flakes</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Cover the dried chiles (2 whole) with boiling water and soak 20 minutes. Drain, saving the water, and remove the stems and seeds.</li>
 									<li>Heat oven to 450°F and line a large sheet pan with parchment. Blend the chiles, olive oil (3 tbsp), maple syrup (2 tbsp), miso (1 tbsp), tomato paste (1 tbsp), garlic (2 cloves) and salt (½ tsp) with a little soaking water (1–2 tbsp) to a paste.</li>
@@ -4074,6 +4750,8 @@
 									<li>Warm the remaining olive oil (3 tbsp) with the chipotle flakes (1 tsp) in a small pan over low heat 2–3 minutes, until fragrant and red.</li>
 									<li>Spoon the salsa over the pumpkin, drizzle with chipotle oil and scatter with pumpkin seeds (1 tbsp).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4084,7 +4762,9 @@
 							<p class="meta">Serves 4 · 45 minutes · from @starinfinitefood&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Sweet Potatoes</p>
 								<ul>
 									<li>1½ lbs sweet potatoes, cut into half moons</li>
@@ -4106,13 +4786,17 @@
 									<li>1 tbsp honey, plus more to drizzle</li>
 									<li>Crushed almonds, basil and black pepper, to top</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F. Toss the sweet potatoes (1½ lbs) with the arrowroot (1 tbsp), olive oil (2 tbsp), cumin (1 tbsp), oregano (1 tbsp), chili powder (1½ tsp), paprika (1½ tsp) and salt (½ tsp).</li>
 									<li>Spread on a sheet pan in one layer. Roast 30–35 minutes, flipping halfway, until browned and tender.</li>
 									<li>In a food processor, blend the goat cheese (6 oz, ~¾ cup), yogurt (6 tbsp), lemon, olive oil (1 tbsp) and garlic (1 clove) about 30 seconds, until smooth. Fold in the honey (1 tbsp).</li>
 									<li>Spread the goat cheese on a plate and pile the potatoes on top. Finish with almonds, basil, honey and pepper.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4123,7 +4807,9 @@
 							<p class="meta">Serves 8 · theoriginaldish.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2½ cups apple cider</li>
 									<li>½ cup brown sugar</li>
@@ -4140,7 +4826,9 @@
 									<li>½ cup chopped roasted hazelnuts</li>
 									<li>Fresh thyme leaves, for topping</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Boil the cider (2½ cups) and brown sugar (½ cup) in a small saucepan over medium-high for 2–3 minutes. Simmer on medium-low 35–40 minutes, until thick and syrupy. Set aside.</li>
 									<li>Meanwhile, cook the bacon (12 oz, ~2 cups) in a 12&quot; cast-iron skillet over medium-low 15–20 minutes, stirring often, until crisp.</li>
@@ -4150,6 +4838,8 @@
 									<li>Return the first batch and the shallot. Stir in the vinegar (2 tbsp) and lemon juice (2 tbsp) and cook about 1 minute. Salt to taste.</li>
 									<li>Move to a platter. Top with the bacon, manchego (4 oz, ~1 cup), hazelnuts (½ cup), a pinch of thyme and the cider syrup.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4160,7 +4850,9 @@
 							<p class="meta">Serves 8 · 47 minutes · themodernproper.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Gratin</p>
 								<ul>
 									<li>1 tbsp unsalted butter, melted, for the dish</li>
@@ -4182,7 +4874,9 @@
 									<li>¼ cup grated parmesan</li>
 									<li>3 tbsp extra-virgin olive oil</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 425°F with a rack in the center. Grease a 9x13&quot; baking dish with the butter (1 tbsp).</li>
 									<li>Heat the olive oil (2 tbsp) in a large skillet over medium. Cook the leeks (3 cups) about 4 minutes, until soft. Add the garlic (4 cloves) for 1 minute. Move to a large bowl and toss with the Brussels sprouts (1 lb).</li>
@@ -4190,6 +4884,8 @@
 									<li>Toss the sauce with the sprouts. Spread in the dish and bake about 20 minutes, until tender.</li>
 									<li>Mix the panko (1 cup), parmesan (¼ cup) and olive oil (3 tbsp). Sprinkle over the top and bake 5–6 minutes more, until golden.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4200,7 +4896,9 @@
 							<p class="meta">Serves 4 · 30 minutes · servingdumplings.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Beer Mushrooms</p>
 								<ul>
 									<li>3 cups mixed mushrooms, torn</li>
@@ -4224,7 +4922,9 @@
 									<li>4 poached eggs (optional)</li>
 									<li>Fried sage, chives and flaky salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the butter (1 tbsp) and olive oil (2 tbsp) in a large skillet over high. Cook the mushrooms (3 cups) until browned.</li>
 									<li>Lower to medium, add the onions (3 whole) and cook until soft. Add the garlic (2 cloves) for 1 minute. Toss in the cornstarch (1 tbsp).</li>
@@ -4233,6 +4933,8 @@
 									<li>If using the eggs (4 whole), poach 4 minutes in barely simmering water with a splash of vinegar.</li>
 									<li>Top the polenta with the mushrooms, eggs, sage, chives and flaky salt.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4243,7 +4945,9 @@
 							<p class="meta">Serves 4 · recreated from Beth Adamson&#x27;s @boroughchef dish; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Gratin</p>
 								<ul>
 									<li>1 large head broccoli (about 1¼ lbs), florets and peeled stem chopped</li>
@@ -4266,7 +4970,9 @@
 									<li>1 tbsp olive oil</li>
 									<li>1 tsp fresh thyme leaves</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Boil the broccoli (1 head) in salted water 2 minutes. Drain very well.</li>
 									<li>Melt the butter (3 tbsp) in a large ovenproof skillet over medium. Cook the leek (1 whole) 6–8 minutes, until soft. Add the garlic (2 cloves) for 1 minute.</li>
@@ -4275,6 +4981,8 @@
 									<li>Mix the breadcrumbs (1 cup), walnuts (½ cup), Comté (2 oz, ~½ cup), olive oil (1 tbsp) and thyme (1 tsp). Scatter over the top.</li>
 									<li>Bake 25–30 minutes, until bubbling and golden. Cover with foil if the nuts brown too fast. Rest 5 minutes.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4285,7 +4993,9 @@
 							<p class="meta">Serves 6 · 1 hour 40 minutes · servingdumplings.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>3 lbs starchy potatoes</li>
 									<li>3 oz sharp cheddar (~¾ cup grated)</li>
@@ -4307,7 +5017,9 @@
 									<li>½ tsp cayenne (optional)</li>
 									<li>½ tsp smoked paprika</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Slice the potatoes (3 lbs) ⅛&quot; thick with a mandoline or very sharp knife.</li>
 									<li>In a large bowl, combine the cheddar (3 oz, ~¾ cup), parmesan (2 oz, ~½ cup), salt (1 tsp), pepper (1 tsp), dried onion (1 tsp), garlic powder (1 tsp), cayenne (½ tsp), smoked paprika (½ tsp), thyme (2 tsp), cream (1¾ cups), milk (¾ cup) and melted butter (2 tbsp).</li>
@@ -4316,6 +5028,8 @@
 									<li>Cover with foil and bake 60 minutes, until tender and cooked through.</li>
 									<li>Uncover. Sprinkle with black pepper, the chili flakes (½ tsp) and sage (10 leaves). Bake about 30 minutes more, until deep golden brown and crispy on top. Rest 10 minutes before serving.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4329,7 +5043,9 @@
 							<p class="meta">Makes 1¼ cups · 15 minutes · bromabakery.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 cup sugar</li>
 									<li>6 tbsp unsalted butter, room temperature</li>
@@ -4338,7 +5054,9 @@
 									<li>½ cup heavy cream (⅓ cup for thicker caramel)</li>
 									<li>½–1 tsp sea salt. Don&#x27;t add salt if you use salted butter.</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Put the sugar (1 cup) in a heavy-bottomed saucepan over medium-low heat. Gently swirl the pan about every 20 seconds until the sugar is completely melted. It will clump before it slowly melts. Be patient and watch closely so it doesn&#x27;t burn.</li>
 									<li>As soon as it&#x27;s melted, take the pan off the heat and stir in the butter (6 tbsp). It will bubble violently, which is normal.</li>
@@ -4346,6 +5064,8 @@
 									<li>Let a spoonful cool, then taste it. Taste carefully if hot. If you used unsalted butter, add more salt if you like (up to ½ tsp).</li>
 									<li>Pour into a small bowl or jar and cool completely before using. Keeps airtight 1 month in the fridge or 3 months in the freezer.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4356,7 +5076,9 @@
 							<p class="meta">Serves 3–4 · 10 minutes (estimate) · recipetineats.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>3 tbsp butter</li>
 									<li>3 tbsp flour, any white kind</li>
@@ -4367,7 +5089,9 @@
 									<li>Bone broth, enough to bring the pan liquid up to 1 cup</li>
 									<li>1 cup water</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Make this while the chicken rests. Pour all the liquid from the roasting pan into a measuring cup and top up with bone broth (to 1 cup total). The pan juices are very salty, so use an unsalted or low-sodium bone broth if you can.</li>
 									<li>Melt the butter (3 tbsp) in a saucepan over medium heat. Add the flour (3 tbsp) and stir for 1 minute.</li>
@@ -4375,6 +5099,8 @@
 									<li>Add the rest of the mix (½ cup) and the water (1 cup). Cook 2 minutes, stirring regularly, until the gravy thickens.</li>
 									<li>Season with pepper. Taste before adding any salt; it probably won&#x27;t need it.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4385,7 +5111,9 @@
 							<p class="meta">Makes about 2½ cups · 15 minutes · adapted from cookieandkate.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 cups grated cucumber, unpeeled (about 1 medium, 10 oz)</li>
 									<li>1½ cups plain Greek yogurt</li>
@@ -4396,7 +5124,9 @@
 									<li>½ garlic clove, microplaned</li>
 									<li>½ tsp fine sea salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Grate the cucumber (2 cups) on the large holes of a box grater. No need to peel or seed it.</li>
 									<li>Lightly squeeze the cucumber over the sink, one big handful at a time, to remove extra moisture. Put it in a serving bowl.</li>
@@ -4404,6 +5134,8 @@
 									<li>Rest 5 minutes so the flavors blend. Taste and add more lemon or lime juice, herbs or salt if needed.</li>
 									<li>Serve right away or chill. Leftovers keep about 4 days in the fridge.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4414,7 +5146,9 @@
 							<p class="meta">Makes 1 plate · 5 minutes (estimate) · our own recipe</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>Olive oil, a good pour</li>
 									<li>Capers, a few spoonfuls</li>
@@ -4428,7 +5162,9 @@
 									<li>Paprika, a pinch (optional)</li>
 									<li>Bread, for dipping</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Pour the olive oil (a good pour) onto a plate with a rim.</li>
 									<li>Scatter the capers (a few spoonfuls), chopped artichoke hearts (a handful) and minced raw garlic (to taste) over the oil.</li>
@@ -4436,6 +5172,8 @@
 									<li>Finish with the vinegar (a splash) and, if you like, paprika (a pinch).</li>
 									<li>Serve with bread for dipping.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4446,7 +5184,9 @@
 							<p class="meta">Makes about ½ cup (estimate) · 10 minutes (estimate) · from @kalememaybe&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>½ garlic clove, microplaned</li>
 									<li>½ small shallot, very finely chopped</li>
@@ -4460,13 +5200,17 @@
 									<li>2 tbsp apple cider vinegar</li>
 									<li>Salt, to taste</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Chop the shallot (½ small) as finely as you can without crushing it. Microplane the garlic (½ clove).</li>
 									<li>Soak the shallot and garlic in the lemon juice (½ lemon) while you chop the parsley (¼ cup).</li>
 									<li>Add the olive oil (¼ cup) and cider vinegar (2 tbsp). Mix well with a fork to emulsify.</li>
 									<li>Stir in the parsley (¼ cup), oregano (½ tsp) and crushed red pepper (¼ tsp). Salt to taste.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4477,7 +5221,9 @@
 							<p class="meta">Makes about 2½ cups · from @aaron.alterman&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Crispy Bits and Oil</p>
 								<ul>
 									<li>2 large shallots, thinly sliced</li>
@@ -4495,7 +5241,9 @@
 									<li>1 tsp sugar</li>
 									<li>2–3 tsp salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Put the gochugaru (1 cup), chili flakes (2 tbsp) and Sichuan peppercorns (1 tbsp) in a large heatproof bowl. Set a strainer on top.</li>
 									<li>Heat the oil (2 cups) in a saucepan over medium. Fry the shallots (2 whole) and garlic (5 cloves), stirring, until golden and crispy. They go from golden to burnt quickly.</li>
@@ -4503,6 +5251,8 @@
 									<li>Let the oil cool. Stir in the crispy bits, sesame seeds (2 tbsp), sesame oil (1 tbsp), soy sauce (1 tbsp), sugar (1 tsp) and salt (2–3 tsp).</li>
 									<li>Store in an airtight jar in the fridge.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4513,7 +5263,9 @@
 							<p class="meta">Makes 1 loaf · ~24 hours with waiting (start the evening before) · Kaci&#x27;s own recipe</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Levain (Night Before)</p>
 								<ul>
 									<li>66 g active starter, from the fridge</li>
@@ -4527,7 +5279,9 @@
 									<li>450 g bread flour, plus a little for shaping</li>
 									<li>10 g salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Around 7–8 pm, roughly mix the starter (66 g), water (66 g) and flour (66 g) in a jar with room to double. Mark the height. Leave out overnight, at room temperature or slightly warmer, until doubled.</li>
 									<li>In the morning, put the levain (100 g), water (275 g), flour (450 g) and salt (10 g) in a stand mixer with the dough hook. Return 66 g of the leftover levain to the fridge as your next starter.</li>
@@ -4541,6 +5295,8 @@
 									<li>Remove from the pan, peel off the parchment and cool on a rack 1–2 hours before slicing.</li>
 									<li>Note: these amounts are for winter, when it&#x27;s dry. In humid seasons, try 250 g water and 475 g flour in the dough.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4554,7 +5310,9 @@
 							<p class="meta">20 minutes (estimate), plus chilling · our own recipe</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Clusters</p>
 								<ul>
 									<li>Cashews or pecans, 3–5 per turtle</li>
@@ -4566,7 +5324,9 @@
 									<li>Milk or dark chocolate, as much as you need to top your turtles</li>
 									<li>Flaky sea salt</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Lay out clumps of cashews or pecans (3–5 nuts each) on a baking sheet. Place the nuts close together and overlapping a little, with as few gaps as possible.</li>
 									<li>If you like, tuck dried fruit into the clumps. Craisins or dried cherries are a good choice.</li>
@@ -4576,6 +5336,8 @@
 									<li>Take the turtles out of the fridge and drizzle the chocolate on top of the caramel, leaving some nuts poking out at the edge.</li>
 									<li>Sprinkle flaky sea salt on top before the chocolate sets. Refrigerate at least 10 minutes more to harden.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4586,7 +5348,9 @@
 							<p class="meta">Makes 8 large cookies · 21 minutes · modernhoney.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 cup cold butter, cut into small cubes</li>
 									<li>1 cup brown sugar</li>
@@ -4602,7 +5366,9 @@
 									<li>2 cups chocolate chips</li>
 									<li>2 cups walnuts, roughly chopped</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 410°F.</li>
 									<li>In a large bowl, cream the cold butter (1 cup), brown sugar (1 cup) and granulated sugar (½ cup) 4 minutes, until creamy.</li>
@@ -4611,6 +5377,8 @@
 									<li>Divide into 8 large balls. Place on light-colored cookie sheets, 4 to a sheet.</li>
 									<li>Bake 9–12 minutes, until golden brown on top. Rest at least 10 minutes to set.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4621,7 +5389,9 @@
 							<p class="meta">Serves 6 · 15 minutes · mob.co.uk</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Rice and Pineapple</p>
 								<ul>
 									<li>20 oz fresh pineapple (~3½ cups chunks)</li>
@@ -4640,7 +5410,9 @@
 									<li>2½ tbsp superfine sugar (30 g)</li>
 									<li>1 tbsp cornstarch</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat the broiler to high. Toast the coconut flakes (⅓ cup) on a sheet pan 1–3 minutes, until golden. Set aside.</li>
 									<li>Cut the pineapple (20 oz, ~3½ cups) into ¾&quot; chunks. Broil until charred, turning halfway.</li>
@@ -4648,6 +5420,8 @@
 									<li>In a saucepan, combine the coconut milk (2 cans), vanilla (1 tsp), cinnamon (1 stick), salt (½ tsp) and sugar (2½ tbsp). Mix the cornstarch (1 tbsp) with a splash of water and add. Whisk over medium heat until it bubbles. Taste for sugar.</li>
 									<li>Reheat the rice (3 cups) until steaming hot and divide among bowls. Ladle on the sauce. Top with the pineapple, coconut and lime zest (1 lime).</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4658,7 +5432,9 @@
 							<p class="meta">Serves 6 · recreated from @joelbennetts&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>1 sheet all-butter puff pastry (about 9 oz), thawed but cold</li>
 									<li>5–6 ripe but firm bananas</li>
@@ -4671,7 +5447,9 @@
 									<li>1 tsp vanilla extract</li>
 									<li>Crème fraîche or ice cream, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Cut the pastry (1 sheet) into an 11&quot; circle. Prick all over with a fork and keep in the fridge.</li>
 									<li>In a 10&quot; ovenproof skillet, cook the sugar (¾ cup) and water (2 tbsp) over medium heat without stirring 6–8 minutes, until deep amber. Swirl the pan if it colors unevenly.</li>
@@ -4680,6 +5458,8 @@
 									<li>Lay the pastry over the top and tuck the edges down inside the pan. Bake 30–35 minutes, until puffed and deep golden.</li>
 									<li>Rest 5 minutes. Put a large plate over the skillet and flip in one quick move, using oven mitts. The caramel is very hot. Serve warm with crème fraîche.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4690,7 +5470,9 @@
 							<p class="meta">Serves 4 · 25 minutes · howsweeteats.com</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<ul>
 									<li>2 tbsp butter</li>
 									<li>1 cup steel cut oats</li>
@@ -4707,13 +5489,17 @@
 									<li>Whipped coconut cream, for topping</li>
 									<li>Sliced almonds, for topping</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Melt the butter (2 tbsp) in a pot or large skillet over medium-low heat. Stir in the oats (1 cup) and cinnamon (¼ tsp). Cook 3–4 minutes, stirring often, until toasty.</li>
 									<li>Add the water (2 cups), milk (1½ cups) and salt (¼ tsp). Bring to a boil, then reduce to a simmer. Cook 15 minutes, stirring often.</li>
 									<li>Stir in the pumpkin butter (⅓ cup), vanilla (2 tsp) and nutmeg (1 pinch). Taste. Pumpkin butters vary in sweetness, so add maple syrup or honey if needed.</li>
 									<li>Top with coconut cream, sliced almonds, a dollop of pumpkin butter and a sprinkle of cinnamon.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4724,7 +5510,9 @@
 							<p class="meta">Makes 12 · 50 minutes · from @wellmadebykiley&#x27;s caption</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Dough and Coating</p>
 								<ul>
 									<li>1½ cups self-rising flour (or all-purpose plus 2 tsp baking powder and ½ tsp salt)</li>
@@ -4741,7 +5529,9 @@
 									<li>½ cup powdered sugar</li>
 									<li>1–2 tbsp milk</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 375°F. Grease a 12-cup muffin tin well. Divide the apples (2 whole) among the cups.</li>
 									<li>Mix the flour (1½ cups) and yogurt (1½ cups) into a soft dough. Add a little flour if it is too sticky to roll.</li>
@@ -4750,6 +5540,8 @@
 									<li>Bake 20–23 minutes, until golden and cooked through. Cool 10 minutes, then turn out upside down.</li>
 									<li>Whisk the powdered sugar (½ cup) with the milk (1–2 tbsp) and drizzle over the top.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4760,7 +5552,9 @@
 							<p class="meta">Serves 6 · recreated from @hanaquon&#x27;s post; amounts are estimates</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Squash Shells</p>
 								<ul>
 									<li>3 honeynut squash (about ¾ lb each)</li>
@@ -4776,7 +5570,9 @@
 									<li>1 pinch salt</li>
 									<li>2 tbsp granulated sugar</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 400°F. Halve the squash (3 whole) lengthwise and scoop out the seeds. Rub with the oil (1 tbsp) and a pinch of salt. Roast cut side down on a parchment-lined sheet pan 30–40 minutes, until tender but still holding their shape. Cool. Lower the oven to 325°F.</li>
 									<li>Scoop out the flesh, leaving a ¼&quot; wall so the shells stay sturdy. Purée the flesh until smooth and measure out what you need (½ cup).</li>
@@ -4786,6 +5582,8 @@
 									<li>Cool, then chill at least 2 hours.</li>
 									<li>Just before serving, sprinkle each with sugar (1 tsp) and torch until deep amber. Let harden 2 minutes.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4796,7 +5594,9 @@
 							<p class="meta">Serves 1 · 1 hour 15 minutes · Eleanor Wilkinson, thehappyfoodie.co.uk</p>
 							<details>
 								<summary>Recipe</summary>
-								<h4>Ingredients</h4>
+								<div class="recipe-cols">
+																<div class="r-ingredients">
+<h4>Ingredients</h4>
 								<p class="group-label">Pudding</p>
 								<ul>
 									<li>1–2 Medjool dates, pitted and chopped (25 g)</li>
@@ -4817,7 +5617,9 @@
 									<li>Flaky salt</li>
 									<li>Cream or ice cream, to serve</li>
 								</ul>
-								<h4>Steps</h4>
+																</div>
+								<div class="r-steps">
+<h4>Steps</h4>
 								<ol>
 									<li>Heat oven to 350°F. Soak the dates (1–2 dates, 25 g) in the boiling water (1¾ tbsp) for 20 minutes, then mash.</li>
 									<li>Stir in the vanilla (¼ tsp), brown sugar (1½ tbsp), molasses (1½ tsp) and softened butter (1 tbsp). Mix in the flour (3 tbsp), baking soda (1 pinch) and salt (1 pinch) until just combined.</li>
@@ -4825,6 +5627,8 @@
 									<li>Gently pour the boiling water (3½ tbsp) over the top. Don&#x27;t stir. It sinks and makes the sauce.</li>
 									<li>Bake 35 minutes, until the top is set and the sauce bubbles at the edges. Cool 10 minutes. Top with flaky salt and serve with cream.</li>
 								</ol>
+															</div>
+								</div>
 							</details>
 						</div>
 					</div>
@@ -4837,5 +5641,18 @@
 			</div>
 
 		</div>
+		<aside class="pin-tray" hidden aria-label="Shopping list">
+			<div class="pin-tray-head">
+				<h3>Shopping list</h3>
+				<button type="button" class="tray-close" aria-label="Close shopping list">×</button>
+			</div>
+			<p class="pin-tray-meta"></p>
+			<p class="tray-hint">Check off anything you already have — checked items are left out when you copy the list.</p>
+			<div class="pin-tray-body"></div>
+			<button type="button" class="tray-copy">Copy list</button>
+		</aside>
+
+		<script src="js/recipesearch.js"></script>
+		<script src="js/recipepins.js"></script>
 	</body>
 </html>

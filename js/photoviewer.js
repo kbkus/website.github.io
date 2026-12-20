@@ -34,7 +34,10 @@
 		'<button class="lb-btn lb-prev" aria-label="Previous photo">‹</button>' +
 		'<button class="lb-btn lb-next" aria-label="Next photo">›</button>' +
 		'<div class="lb-stage">' +
-			'<img class="lb-img" alt="">' +
+			'<div class="lb-photo">' +
+				'<img class="lb-img" alt="">' +
+				'<span class="lb-watermark">© KACI KUS</span>' +
+			'</div>' +
 			'<div class="lb-wall" hidden><div class="lb-room"></div></div>' +
 			'<p class="lb-caption" hidden></p>' +
 		'</div>' +
@@ -47,6 +50,7 @@
 
 	var stage = lb.querySelector('.lb-stage');
 	var stageImg = lb.querySelector('.lb-img');
+	var photoWrap = lb.querySelector('.lb-photo');
 	var wall = lb.querySelector('.lb-wall');
 	var room = lb.querySelector('.lb-room');
 	var caption = lb.querySelector('.lb-caption');
@@ -146,7 +150,7 @@
 
 	function showGuide() {
 		guideOn = true;
-		stageImg.setAttribute('hidden', '');
+		photoWrap.setAttribute('hidden', '');
 		wall.removeAttribute('hidden');
 		caption.removeAttribute('hidden');
 		drawScene();
@@ -157,7 +161,7 @@
 		guideOn = false;
 		wall.setAttribute('hidden', '');
 		caption.setAttribute('hidden', '');
-		stageImg.removeAttribute('hidden');
+		photoWrap.removeAttribute('hidden');
 		markActive();
 	}
 

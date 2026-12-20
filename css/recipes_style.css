@@ -1,12 +1,17 @@
+/* Caveat is the handwritten face for headings and the category tabs. */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap');
+
 @font-face { font-family: Ailerons-Regular; src: url('../Fonts/Ailerons-Regular.otf'); }
 
 .recipes
 {
-    font: 15px/1.5 Arial, Helvetica, sans-serif;
-    background-color: rgba(169, 169, 169, 0);
-    background: url("../Images/mist.jpg") no-repeat center center fixed;
-    background-size: cover;
-    background-position: center;
+    font: 15px/1.6 Arial, Helvetica, sans-serif;
+    color: #40342c;
+    /* hand-drawn gingham tile over a warm cream ground */
+    background-color: #fdf6ec;
+    background-image: url("../Images/gingham.svg");
+    background-repeat: repeat;
+    background-size: 148px 148px;
     background-attachment: fixed;
 }
 
@@ -21,15 +26,20 @@
     overflow-y: scroll;
 }
 
+/* ---------- header ---------- */
+
+.recipes #header { position: relative; z-index: 5; }
+
 .recipes #links a
 {
     font-family: Ailerons-Regular;
     font-size: 15px;
     text-decoration: none;
-    color: white;
+    color: #8c3b31;
 }
 
-/* nav links sit in the top right corner and space themselves */
+.recipes #links a:hover { color: #40342c; }
+
 .recipes #links
 {
     position: absolute;
@@ -50,7 +60,7 @@
     font-family: Ailerons-Regular;
     font-size: 30px;
     text-decoration: none;
-    color: white;
+    color: #8c3b31;
 }
 
 .body-main
@@ -61,78 +71,208 @@
     text-align: center;
 }
 
+/* ---------- intro ---------- */
+
 .intro
 {
-    color: white;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
-    max-width: 640px;
-    margin: 0 auto 40px auto;
+    max-width: 620px;
+    margin: 0 auto 36px auto;
 }
 
 .intro h1
 {
-    font-family: Ailerons-Regular;
-    font-size: 36px;
-    font-weight: normal;
-    letter-spacing: 2px;
-    margin: 0 0 8px 0;
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1;
+    color: #8c3b31;
+    margin: 0 0 6px 0;
+    transform: rotate(-1.5deg);
 }
 
-/* jump links to each section */
+.intro p
+{
+    font-size: 15px;
+    color: #5c4c41;
+    margin: 0;
+}
+
+/* ---------- search ---------- */
+
+/* The dock keeps the search bar in view while the list scrolls. Scrolling
+   happens on .container, which is the sticky positioning context here. */
+.search-dock
+{
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    margin: 0 0 26px 0;
+    padding: 14px 0 12px 0;
+    background-color: rgba(253, 246, 236, 0.95);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    border-bottom: 1px solid rgba(194, 86, 74, 0.3);
+}
+
+.recipe-search
+{
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+/* the clear button centres on the input, not on the block as a whole */
+.search-row { position: relative; }
+
+.recipe-search input
+{
+    width: 100%;
+    box-sizing: border-box;
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 23px;
+    line-height: 1.2;
+    color: #40342c;
+    background-color: #fffdf7;
+    padding: 10px 44px 11px 18px;
+    border: 2px solid #c2564a;
+    /* same hand-cut corners as the category tabs */
+    border-radius: 14px 10px 16px 9px / 10px 15px 9px 14px;
+    box-shadow: 2px 3px 0 rgba(140, 59, 49, 0.18);
+    outline: none;
+}
+
+.recipe-search input::placeholder { color: #b39a8c; }
+
+.recipe-search input:focus
+{
+    border-color: #8c3b31;
+    box-shadow: 3px 4px 0 rgba(140, 59, 49, 0.28);
+}
+
+.search-clear
+{
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    font-size: 21px;
+    line-height: 1;
+    color: #8c3b31;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.search-clear:hover { color: #c2564a; }
+
+.search-count
+{
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 19px;
+    color: #7b6659;
+    margin: 6px 0 0 0;
+    min-height: 1em;
+}
+
+/* hidden cards and sections must not keep their grid/flex display */
+.card[hidden], .grid[hidden], .section-title[hidden], .section-nav[hidden]
+{
+    display: none !important;
+}
+
+/* ---------- category tabs ----------
+   Index-card tabs pinned up at slightly different angles, the way a recipe
+   box divider sits. Each gets its own tilt via :nth-child below. */
+
 .section-nav
 {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 14px;
-    margin-bottom: 40px;
+    align-items: flex-end;
+    gap: 10px 14px;
+    margin: 0 auto 50px auto;
+    padding: 0 10px;
+    max-width: 900px;
 }
 
 .section-nav a
 {
-    font-size: 13px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
+    position: relative;
+    display: block;
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 25px;
+    line-height: 1.1;
     text-decoration: none;
-    color: white;
-    background-color: rgba(47, 79, 79, 0.45);
-    border: 1px solid rgba(255, 255, 255, 0.45);
-    border-radius: 3px;
-    padding: 5px 12px;
+    color: #6b4a2f;
+    background-color: #fffdf7;
+    padding: 9px 20px 10px 20px;
+    /* uneven corners read as cut-by-hand rather than machined */
+    border-radius: 14px 10px 16px 9px / 10px 15px 9px 14px;
+    border: 2px solid #c2564a;
+    box-shadow: 2px 3px 0 rgba(140, 59, 49, 0.18);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
 
-.section-nav a:hover { background-color: rgba(47, 79, 79, 0.75); }
+.section-nav a:nth-child(5n+1) { transform: rotate(-2.2deg); }
+.section-nav a:nth-child(5n+2) { transform: rotate(1.6deg); }
+.section-nav a:nth-child(5n+3) { transform: rotate(-0.9deg); }
+.section-nav a:nth-child(5n+4) { transform: rotate(2.4deg); }
+.section-nav a:nth-child(5n+5) { transform: rotate(-1.4deg); }
+
+.section-nav a:hover
+{
+    transform: rotate(0deg) translateY(-3px);
+    box-shadow: 3px 5px 0 rgba(140, 59, 49, 0.28);
+    background-color: #fff;
+}
+
+/* ---------- section headings ---------- */
 
 .section-title
 {
-    font-family: Ailerons-Regular;
-    font-size: 26px;
-    font-weight: normal;
-    letter-spacing: 3px;
-    color: white;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 40px;
+    font-weight: 700;
+    color: #8c3b31;
     text-align: left;
-    margin: 44px 0 16px 0;
-    padding-bottom: 6px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.45);
-    scroll-margin-top: 110px;
+    margin: 52px 0 18px 0;
+    padding-bottom: 10px;
+    scroll-margin-top: 120px;
+    /* a wavy pen line instead of a ruled border */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='8' viewBox='0 0 120 8'%3E%3Cpath d='M0 5 C 15 1.5, 30 7.5, 45 4.5 S 75 1.5, 90 5 S 112 6.5, 120 3.5' fill='none' stroke='%23c2564a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-position: left bottom;
 }
+
+/* ---------- recipe cards ---------- */
 
 .grid
 {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 20px;
+    gap: 22px;
     align-items: start;
 }
 
 .card
 {
-    background-color: rgba(245, 245, 245, 0.88);
-    border-radius: 8px;
+    background-color: #fffdf7;
+    border: 2px solid rgba(194, 86, 74, 0.45);
+    border-radius: 10px 8px 12px 7px / 8px 12px 7px 11px;
+    box-shadow: 2px 3px 0 rgba(140, 59, 49, 0.14);
     overflow: hidden;
     text-align: left;
-    color: #2b2b2b;
+    color: #40342c;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.card:hover
+{
+    transform: translateY(-3px);
+    box-shadow: 3px 6px 0 rgba(140, 59, 49, 0.22);
 }
 
 .card img
@@ -147,15 +287,18 @@
 
 .card h3
 {
-    font-size: 16px;
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.15;
     margin: 0 0 4px 0;
-    color: #1f3333;
+    color: #8c3b31;
 }
 
 .card .meta
 {
     font-size: 12px;
-    color: #556363;
+    color: #7b6659;
     margin: 0;
 }
 
@@ -165,32 +308,34 @@
 .card summary
 {
     cursor: pointer;
-    font-size: 13px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    color: darkslategray;
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 20px;
+    color: #c2564a;
     list-style: none;
 }
 
 .card summary::-webkit-details-marker { display: none; }
 .card summary:after { content: " +"; }
 .card details[open] summary:after { content: " \2212"; }
-.card summary:hover { text-decoration: underline; }
+.card summary:hover { color: #8c3b31; }
+.card summary:focus { outline: none; }
+.card summary:focus-visible { outline: 2px solid #c2564a; outline-offset: 3px; }
+.pin-btn:focus { outline: none; }
+.pin-btn:focus-visible { outline: 2px solid #8c3b31; outline-offset: 2px; }
 
 .card h4
 {
-    font-size: 13px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    color: #1f3333;
-    margin: 12px 0 4px 0;
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 21px;
+    color: #8c3b31;
+    margin: 12px 0 2px 0;
 }
 
 .card .group-label
 {
     font-size: 12px;
     font-style: italic;
-    color: #556363;
+    color: #7b6659;
     margin: 8px 0 2px 0;
 }
 
@@ -203,11 +348,13 @@
 
 .card li { margin-bottom: 3px; }
 
+/* ---------- footer ---------- */
+
 #footer
 {
     text-align: center;
     width: 100%;
-    color: rgba(245, 245, 245, 0.75);
+    color: #8a7465;
     padding-bottom: 20px;
 }
 
@@ -222,8 +369,312 @@
     margin-top: 0px;
     border: 0;
     transition-duration: 0.2s;
-    background-color: rgba(255, 255, 255, 0.445);
+    background-color: rgba(255, 253, 247, 0.75);
     transition-timing-function: ease-in;
 }
-#header:hover>.RecipesTitle #name { color: black; }
-#header:hover>#links a { color: black; }
+#header:hover>.RecipesTitle #name { color: #8c3b31; }
+#header:hover>#links a { color: #8c3b31; }
+
+@media (max-width: 600px)
+{
+    .intro h1 { font-size: 46px; }
+    .section-nav a { font-size: 21px; padding: 7px 15px 8px 15px; }
+    .section-title { font-size: 32px; }
+}
+
+/* ---------- pinning ---------- */
+
+.pin-bar
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto 26px auto;
+}
+
+.pin-bar[hidden] { display: none !important; }
+
+.pin-bar button
+{
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 20px;
+    color: #6b4a2f;
+    background-color: #fffdf7;
+    padding: 5px 16px 6px 16px;
+    border: 2px solid #c2564a;
+    border-radius: 12px 9px 14px 8px / 9px 13px 8px 12px;
+    box-shadow: 2px 3px 0 rgba(140, 59, 49, 0.18);
+    cursor: pointer;
+}
+
+.pin-bar button:hover
+{
+    background-color: #fff;
+    box-shadow: 3px 4px 0 rgba(140, 59, 49, 0.28);
+}
+
+.card { position: relative; }
+
+.pin-btn
+{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    color: #8c3b31;
+    background-color: rgba(255, 253, 247, 0.92);
+    border: 2px solid #c2564a;
+    border-radius: 50%;
+    box-shadow: 1px 2px 0 rgba(140, 59, 49, 0.25);
+    cursor: pointer;
+    transition: transform 0.12s ease;
+}
+
+.pin-btn:hover { transform: scale(1.1); }
+
+.pin-btn svg
+{
+    width: 14px;
+    height: 17px;
+    display: block;
+    /* hollow bookmark until pinned, then solid */
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linejoin: round;
+}
+
+.pin-btn.on
+{
+    color: #fffdf7;
+    background-color: #c2564a;
+}
+
+.pin-btn.on svg { fill: currentColor; }
+
+.card.pinned { border-color: #c2564a; }
+
+/* ---------- a card opened wide ----------
+   An open recipe spans the full grid width and lays its photo, ingredients
+   and steps out side by side instead of growing in one tall column. */
+
+.card.expanded
+{
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(220px, 30%) 1fr;
+    align-items: stretch;
+}
+
+.card.expanded img
+{
+    height: 100%;
+    min-height: 260px;
+}
+
+.card.expanded .card-body { padding: 18px 22px 22px 22px; }
+
+.card.expanded h3 { font-size: 31px; }
+
+/* Ingredients and steps sit in real columns, so each heading stays with its
+   own list instead of flowing down one column and across. The grid goes on an
+   inner wrapper: <details> puts its non-summary children in an anonymous box,
+   so a grid on <details> itself never reaches them. */
+.card.expanded .recipe-cols
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
+    align-items: start;
+    margin-top: 6px;
+}
+
+.card.expanded .r-ingredients h4,
+.card.expanded .r-steps h4 { margin-top: 0; }
+
+@media (max-width: 760px)
+{
+    .card.expanded { grid-template-columns: 1fr; }
+    .card.expanded img { min-height: 0; }
+    .card.expanded .recipe-cols { grid-template-columns: 1fr; }
+    .card.expanded .r-steps h4 { margin-top: 12px; }
+}
+
+/* ---------- shopping list tray ---------- */
+
+.pin-tray
+{
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fffdf7;
+    border-left: 2px solid #c2564a;
+    box-shadow: -3px 0 14px rgba(140, 59, 49, 0.18);
+    padding: 18px 18px 16px 18px;
+    box-sizing: border-box;
+}
+
+.pin-tray[hidden] { display: none; }
+
+/* make room for the tray rather than letting it cover the cards */
+.recipes .container.tray-open
+{
+    padding-right: 300px;
+    box-sizing: border-box;
+}
+
+.pin-tray-head
+{
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+}
+
+.pin-tray-head h3
+{
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 30px;
+    font-weight: 700;
+    color: #8c3b31;
+    margin: 0;
+}
+
+.tray-close
+{
+    font-size: 22px;
+    line-height: 1;
+    color: #8c3b31;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0 2px;
+}
+
+.pin-tray-meta
+{
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 18px;
+    color: #7b6659;
+    margin: 2px 0 10px 0;
+}
+
+.tray-hint
+{
+    font-size: 12px;
+    line-height: 1.4;
+    color: #8a7465;
+    background-color: rgba(194, 86, 74, 0.09);
+    border-radius: 6px;
+    padding: 7px 9px;
+    margin: 0 0 10px 0;
+}
+
+.pin-tray-body
+{
+    flex: 1;
+    overflow-y: auto;
+    border-top: 1px solid rgba(194, 86, 74, 0.35);
+    padding-top: 10px;
+}
+
+.tray-group { margin-bottom: 16px; }
+
+.tray-group-head
+{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.tray-group h4
+{
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 21px;
+    color: #8c3b31;
+    margin: 0;
+    line-height: 1.15;
+}
+
+.tray-drop
+{
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    padding: 0;
+    font-size: 15px;
+    line-height: 1;
+    color: #a5968b;
+    background: none;
+    border: 1.5px solid rgba(194, 86, 74, 0.45);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.tray-drop:hover
+{
+    color: #fffdf7;
+    background-color: #c2564a;
+    border-color: #c2564a;
+}
+
+.tray-drop:focus { outline: none; }
+.tray-drop:focus-visible { outline: 2px solid #8c3b31; outline-offset: 2px; }
+
+.tray-group ul { list-style: none; margin: 0; padding: 0; }
+
+.tray-group li { margin-bottom: 3px; }
+
+.tray-group label
+{
+    display: flex;
+    gap: 7px;
+    align-items: flex-start;
+    font-size: 13px;
+    line-height: 1.35;
+    color: #40342c;
+    cursor: pointer;
+}
+
+.tray-group label.got
+{
+    color: #a5968b;
+    text-decoration: line-through;
+}
+
+.tray-group input { margin-top: 3px; accent-color: #c2564a; }
+
+.tray-copy
+{
+    margin-top: 12px;
+    font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
+    font-size: 19px;
+    color: #6b4a2f;
+    background-color: #fffdf7;
+    padding: 5px 14px 6px 14px;
+    border: 2px solid #c2564a;
+    border-radius: 12px 9px 14px 8px / 9px 13px 8px 12px;
+    cursor: pointer;
+}
+
+.tray-copy:hover { background-color: #fff; }
+
+@media (max-width: 900px)
+{
+    .pin-tray { width: 100%; }
+    .recipes .container.tray-open { padding-right: 0; }
+}
