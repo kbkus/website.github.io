@@ -36,33 +36,18 @@
     width: 100%;
 } */
 
-/* put all of the links in the top right hand corner adjacent to
-one another */
-.contact #links #hobbies
+/* nav links sit in the top right corner and space themselves */
+.contact #links
 {
     position: absolute;
     top: 45px;
-    right: 250px;
-}
-.contact #links #contact
-{
-    position: absolute;
-    top: 45px;
-    right: 70px;
-}
-.contact #links #portfolio
-{
-    position: absolute;
-    top: 45px;
-    right: 150px;
+    right: 45px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 22px;
 }
 
-.contact #links #artwork
-{
-    position: absolute;
-    top: 45px;
-    right: 340px;
-}
 
 /* .contact #links #hashtag_project
 {
