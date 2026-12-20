@@ -107,17 +107,17 @@
     top: 0;
     z-index: 20;
     margin: 0 0 26px 0;
-    padding: 14px 0 12px 0;
-    background-color: rgba(253, 246, 236, 0.95);
-    backdrop-filter: blur(3px);
-    -webkit-backdrop-filter: blur(3px);
-    border-bottom: 1px solid rgba(194, 86, 74, 0.3);
+    padding: 12px 0 10px 0;
+    /* no band behind it: the input's own fill carries it, and the strip
+       must not swallow clicks meant for the cards passing underneath */
+    pointer-events: none;
 }
 
 .recipe-search
 {
     max-width: 440px;
     margin: 0 auto;
+    pointer-events: auto;
 }
 
 /* the clear button centres on the input, not on the block as a whole */
@@ -169,12 +169,18 @@
 
 .search-count
 {
+    display: table;
     font-family: Caveat, 'Bradley Hand', 'Segoe Script', cursive;
     font-size: 19px;
     color: #7b6659;
-    margin: 6px 0 0 0;
+    margin: 7px auto 0 auto;
+    padding: 0 10px;
     min-height: 1em;
+    background-color: rgba(253, 246, 236, 0.9);
+    border-radius: 9px;
 }
+
+.search-count:empty { display: none; }
 
 /* hidden cards and sections must not keep their grid/flex display */
 .card[hidden], .grid[hidden], .section-title[hidden], .section-nav[hidden]
