@@ -5,16 +5,16 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<meta name="author" content="Kaci Kus" />
 		<title>Kaci Kus</title>
-		<link rel="stylesheet" href="css/about_style.css" type="text/css"/>
+		<link rel="stylesheet" href="css/home_style.css" type="text/css"/>
 		<link rel="stylesheet" href="css/mobile.css" type="text/css"/>
 		<link href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/lydn/5cnZ/+XJ2f/lydn/5cnZ/+XJ2QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/+XJnf/lydn/5cn//+XJ///lyf//5cn//+XJ///lyf//5cnZ/+XJnQAAAAAAAAAAAAAAAAAAAAAAAAAA/+XJnf/lyf84LiP/OC4j///lyf//5cn//+XJ///lyf//5cn/OC4j/zguI8z/5cmdAAAAAAAAAAAAAAAA/+XJnf/lyf//5cn/OC4j/zguI///5cn//+XJ///lyf//5cn/OC4j/zguI/84LiPM/+XJ///lyZ0AAAAAAAAAAP/lydn/5cn//+XJ/zguI/84LiP//+XJ///lyf//5cn/OC4j/zguI/84LiP//+XJ///lyf//5cnZAAAAAP/lydn/5cn//+XJ///lyf84LiP/OC4j///lyf//5cn/OC4j/zguI/84LiP//+XJ///lyf//5cn//+XJ///lydn/5cnZ/+XJ///lyf//5cn/OC4j/zguI///5cn/OC4j/zguI/84LiP//+XJ///lyf//5cn//+XJ///lyf//5cnZ/+XJ2f/lyf//5cn//+XJ/zguI/84LiP/OC4j/zguI/84LiP//+XJ///lyf//5cn//+XJ///lyf//5cn//+XJ2f/lydn/5cn//+XJ///lyf84LiP/OC4j/zguI/84LiP//+XJ///lyf//5cn//+XJ///lyf//5cn//+XJ///lydn/5cnZ/+XJ///lyf//5cn/OC4j/zguI/84LiP/OC4j/zguI///5cn//+XJ///lyf//5cn//+XJ///lyf//5cnZ/+XJ2f/lyf//5cn//+XJ/zguI/84LiP//+XJ/zguI/84LiP/OC4j///lyf//5cn//+XJ///lyf//5cn//+XJ2QAAAAD/5cnZ/+XJ///lyf84LiP/OC4j///lyf//5cn/OC4j/zguI/84LiP//+XJ///lyf//5cn//+XJ2QAAAAAAAAAA/+XJnf/lyf//5cn/OC4j/zguI///5cn//+XJ///lyf84LiP/OC4j/zguI///5cn//+XJ///lyZ0AAAAAAAAAAAAAAAD/5cmd/+XJ/zguI/84LiP//+XJ///lyf//5cn//+XJ/zguI/84LiOUOC4jlP/lyZ0AAAAAAAAAAAAAAAAAAAAAAAAAAP/lyZ3/5cn//+XJ///lyf//5cn//+XJ///lyf//5cn//+XJ///lyZ0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/lydn/5cnZ/+XJ2f/lydn/5cnZ/+XJ2QAAAAAAAAAAAAAAAAAAAAAAAAAA+B8AAOAHAADAAwAAgAEAAIABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQAAgAEAAMADAADgBwAA+B8AAA==" rel="icon" type="image/x-icon" />
 	</head>
 
-	<body class="about">
+	<body class="home">
 		<div class="container">
 			<div id="header">
 				<!--Title that will be centered on page and will link to home page-->
-				<div class="AboutTitle">
+				<div class="HomeTitle">
 					<a id="name" href="index.html">KACI KUS</a>
 				</div>
 				<!--Create links that will be in the header of every page-->
@@ -27,38 +27,28 @@
 			</div>
 
 			<div class="body-main">
-				<!--This is where my about me information will go-->
-				<div class="column" id="left">
-					<p>I am a Senior Data Science Engineer at <b><a id="p-link" href="https://www.draftkings.com">DraftKings</a></b> in Boston, MA.
-						Previously, I was a Data Scientist and Team Lead at <b><a id="p-link" href="https://www.morsecorp.com/">MORSE Corp</a></b> in Cambridge, MA
-						where I primarily built data pipelines utilizing Python and Pyspark to process, transform, and aggregate machine learning outputs to
-						evaluate model performance. Previously, I was a researcher at Colorado School of Mines where I completed a Master of Science in Geology
-						(May 2021) and published my <b><a id="p-link" href="https://doi.org/10.2110/jsr.2020.32">research</a></b>.
-					<br>
-					<br>
-						My graduate work focused on quantifying the <b><a id="p-link" href="https://github.com/kbkus/Thesis_work/blob/master/Results_core_update.pdf">multi-scale vertical and lateral
-						heterogenity</a></b> of thin-bedded turbidites from sea-cliff outcrops in California. My undergraduate
-						work was on <b><a id="p-link" href="https://pubs.geoscienceworld.org/sepm/jsedres/article/90/6/609/587564?casa_token=mSPZOD1qRMoAAAAA:uz40Cq7_5GBy3_9_uoFV7lrDSvsAyUwRS3EzQuYAvLHqQFCOufdCG_IvLbjkcJ2_qfVfqQ"> soil trends from the Karoo Basin, South Africa</a></b>
-						and their relationship to Permian-Triassic climate change.
-					<br>
-					<br>
-						Please feel free to <b><a id="p-link" href="contact.html">get in touch</a></b>.
-					</p>
+				<!--each tile opens one section of the site-->
+				<div class="entries">
+					<a class="entry-tile" href="paintings.html">
+						<img src="Images/Home/paintings.jpg" alt="">
+						<span class="entry-label">PAINTINGS<span class="entry-sub">Oil and watercolour</span></span>
+					</a>
+					<a class="entry-tile" href="photography.html">
+						<img src="Images/Home/photography.jpg" alt="">
+						<span class="entry-label">PHOTOGRAPHY<span class="entry-sub">Landscapes and close-ups</span></span>
+					</a>
+					<a class="entry-tile" href="recipes.html">
+						<img src="Images/Home/recipes.jpg" alt="">
+						<span class="entry-label">RECIPES<span class="entry-sub">A working recipe box</span></span>
+					</a>
 				</div>
+			</div>
 
-				<!--Profile picture-->
-				<div class="column">
-					<img src="Images/profile_pic.jpg" style="width:70%; min-width: 200px; max-width: 300px">
-				</div>
-
+			<!--footer-->
+			<div id="footer">
+				<p>&copy; Copyright 2026</p>
 			</div>
 
 		</div>
-		<!--footer-->
-		<div id="footer">
-			<p>&copy; Copyright 2026</p>
-		</div>
-
 	</body>
-
 </html>

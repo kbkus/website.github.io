@@ -1,0 +1,173 @@
+@font-face { font-family: Ailerons-Regular; src: url('../Fonts/Ailerons-Regular.otf'); }
+
+.home
+{
+    font: 15px/1.6 Arial, Helvetica, sans-serif;
+    background-color: #1d2524;
+}
+
+.container
+{
+    background: url("../Images/mist.jpg") no-repeat center center fixed;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: absolute;
+    margin: auto;
+    top: 0%;
+    right: 0%;
+    bottom: 0%;
+    left: 0%;
+    overflow-y: auto;
+}
+
+.home #links a
+{
+    font-family: Ailerons-Regular;
+    font-size: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+/* nav links sit in the top right corner and space themselves */
+.home #links
+{
+    position: absolute;
+    top: 45px;
+    right: 45px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 22px;
+}
+
+.home .HomeTitle a
+{
+    width: 100%;
+    position: absolute;
+    text-align: center;
+    top: 30px;
+    font-family: Ailerons-Regular;
+    font-size: 30px;
+    text-decoration: none;
+    color: white;
+}
+
+.body-main
+{
+    width: 88%;
+    max-width: 1100px;
+    margin: 0 auto;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 150px 0 90px 0;
+    box-sizing: border-box;
+}
+
+/* ---------- the three ways in ---------- */
+
+.entries
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.entry-tile
+{
+    position: relative;
+    display: block;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 4px;
+    text-decoration: none;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.35);
+}
+
+.entry-tile img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.entry-tile:hover img { transform: scale(1.05); }
+
+/* a wash so the label stays readable over any photo */
+.entry-tile:after
+{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 58%;
+    background: linear-gradient(to top, rgba(12, 18, 18, 0.78), rgba(12, 18, 18, 0));
+    transition: opacity 0.3s ease;
+}
+
+.entry-tile:hover:after { opacity: 0.85; }
+
+.entry-label
+{
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    right: 0;
+    bottom: 26px;
+    text-align: center;
+    font-family: Ailerons-Regular;
+    font-size: 25px;
+    letter-spacing: 4px;
+    color: white;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+}
+
+.entry-tile .entry-sub
+{
+    display: block;
+    margin-top: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11.5px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+/* ---------- footer ---------- */
+
+#footer
+{
+    text-align: center;
+    width: 100%;
+    color: rgba(245, 245, 245, 0.55);
+    padding: 26px 0 18px 0;
+}
+
+/*hover affects for the header */
+#header:hover
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100px;
+    width: 100%;
+    margin-top: 0px;
+    border: 0;
+    transition-duration: 0.2s;
+    background-color: rgba(255, 255, 255, 0.3);
+    transition-timing-function: ease-in;
+}
+#header:hover>.HomeTitle #name { color: black; }
+#header:hover>#links a { color: black; }
+
+@media (max-width: 760px)
+{
+    .entries { grid-template-columns: 1fr; gap: 16px; }
+    .entry-tile { aspect-ratio: 16 / 10; }
+    .body-main { padding: 10px 0 40px 0; min-height: 0; }
+}
